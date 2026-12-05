@@ -20,8 +20,11 @@ use windows_sys::Win32::{
 use crate::{compression, pe};
 
 const STOCK_SHA: &str = "77ab9c2cf43aeaa3038274fff3822064815a3ea02a1b3c81870cdc12a885c994";
-// The v1.0.0 runtime already decodes the LZ4 blocks written by the HC encoder.
-const V1_LZ4_RUNTIME_SHA: &str = "d3abf526dbf98f4f66b396a3d2176ea5fad5ca112ddc6d2f7e382ee99a8f7215";
+// The published v1.0.0 runtime and its local HC build both decode the current LZ4 format.
+const COMPATIBLE_RUNTIME_HASHES: [&str; 2] = [
+    "d3abf526dbf98f4f66b396a3d2176ea5fad5ca112ddc6d2f7e382ee99a8f7215",
+    "8d0b42982c2283bc229f98b581e4178b3c11099e96c822b1e108a65c4cfdca29",
+];
 const PREVIOUS_RUNTIME_HASHES: [&str; 2] = [
     "fc623f98552d9eda9b9a38b7f8a1c76edb29caa7671f3a2abf761e373fd88414",
     "84dee875f8736c381b0d1fee84ccf859d58465a9dad0ef2d94286a4df7b5c89b",
@@ -170,7 +173,7 @@ impl Install {
             return Ok(false);
         }
         let runtime = read_regular(&self.runtime)?;
-        Ok(runtime == RUNTIME || sha_bytes(&runtime) == V1_LZ4_RUNTIME_SHA)
+        Ok(runtime == RUNTIME || COMPATIBLE_RUNTIME_HASHES.contains(&sha_bytes(&runtime).as_str()))
     }
 
     fn matches_patch(&self, current: &[u8]) -> io::Result<bool> {

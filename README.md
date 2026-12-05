@@ -35,3 +35,5 @@ cargo build --release --locked
 ```
 
 The GUI binary is `target/release/kf2cleaner.exe`. The cleaner embeds the runtime DLL and installs it beside KFGame.exe when you patch.
+
+GitHub Actions builds and tests the Windows executable for pushes and pull requests to `main`. Push a version tag matching `Cargo.toml`, such as `v1.0.1`, to publish the tested executable on GitHub Releases.

@@ -899,7 +899,7 @@ dependencies = [
 
 [[package]]
 name = "kf2cleaner"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "crc32fast",
  "eframe",
