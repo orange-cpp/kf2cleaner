@@ -1,0 +1,31 @@
+# KF2 Cleaner
+
+A Windows x64 egui/eframe cleaner for the Steam release of Killing Floor 2 v1150.
+
+[Download KF2Cleaner.exe](https://github.com/orange-cpp/kf2cleaner/releases/latest/download/KF2Cleaner.exe).
+
+The cleaner and its runtime locate the patch sites and UE3 code with unique signatures. The original executable still needs to match the verified Steam v1150 build. Existing installations with the previous KF2Cleaner runtime can update it from the GUI.
+
+1. Close KF2 and run `KF2Cleaner.exe`. Select the KF2 install folder and scan it.
+2. Click **Back up and patch**. The cleaner verifies the original executable, saves `Binaries\Win64\KFGame.exe.kf2cleaner-original`, and installs the patch and its cosmetic filter runtime. The patch also skips the Tripwire catalog override download, matching the tested configuration.
+3. Click **Delete tested packages…** to review and confirm permanent deletion. The cleaner checks the SHA-256 of each candidate against the tested install before removing it. The list includes up to 457 packages and 25.66 GiB. If Windows denies write access, run the cleaner as administrator.
+4. **Restore executable** reinstalls the byte-verified backup. Use Steam **Verify integrity of game files** to download any deleted assets. Steam verification can also restore the stock executable.
+
+The removal list passed the main menu and solo startup on Burning Paris, Santa's Workshop, and Biolapse. Other maps, online matches, store and inventory previews remain untested. The runtime shipped by the cleaner provides the tested cosmetic filters without the overlay.
+
+## LZ4 package compression
+
+Close KF2 and apply the current patch or **Update runtime**. Click **Compress remaining packages** to convert eligible `.upk` and `.kfm` files in `KFGame\BrewedPC\Packages` and `Maps`. The cleaner keeps the original filenames and verifies the full decoded contents before replacing each file. The runtime reads independent LZ4 blocks on demand. Files in the tested removal list stay available for the regular cleanup button.
+
+Use **Decompress packages** to restore the original asset bytes. Allow enough free space for the files to expand. Decompress before using **Restore executable**. Steam Verify can also restore stock assets and the executable.
+
+## Build
+
+In an x64 Visual Studio developer shell, run:
+
+```powershell
+cargo build --release --locked --manifest-path runtime/Cargo.toml
+cargo build --release --locked
+```
+
+The GUI binary is `target/release/kf2cleaner.exe`. The cleaner embeds the runtime DLL and installs it beside KFGame.exe when you patch.

@@ -1,0 +1,2287 @@
+[
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_Cosmetic_Weekly_MAT.upk",
+    "bytes": 476045,
+    "sha256": "8da92ab1db19def60250e2a9d1c6359c23be089aaf29e6e4bdf6c8a9cd05ee6d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_Cosmetic_Weekly_MESH.upk",
+    "bytes": 5456848,
+    "sha256": "0afa3348648e61aab32568994e260a35d27fb9c270997a62efa79e4a152828ad"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_Cosmetic_Weekly_TEX.upk",
+    "bytes": 36097121,
+    "sha256": "9a613981e692c053bc26e3030adef63d4a7ca0252d89837abf1b0107c93bc1e7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet01_MESH.upk",
+    "bytes": 183656352,
+    "sha256": "1b35b715c0be5ae98cb43fdd256b87a027c09546ea069139dec4b3c97e6238aa"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet03_MESH.upk",
+    "bytes": 156574578,
+    "sha256": "b6f46e0594616ac26dd7869e44f9eff3180362fcc0699df890e34efb539116f2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet04_MESH.upk",
+    "bytes": 65449944,
+    "sha256": "82cf6d5cf0cd6e14a465a2013dda7d2dea775ad94d8055c05a442951a8b4997e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet05_MESH.upk",
+    "bytes": 133029472,
+    "sha256": "31766cd0cabd15aa14ae60487fb3f537fce5d5f617d161604c9cfaf4cc56f8aa"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet05_RoboScully.upk",
+    "bytes": 2042505,
+    "sha256": "1785b582e6da3f70c9c48292ae44e6551af1cb6235ab9f38af1d88fc470524b9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet06_MAT.upk",
+    "bytes": 1850584,
+    "sha256": "2a30415c2461d6d32b6cc831239d037dfad15996f3902a71e5df11897849cff7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet06_MESH.upk",
+    "bytes": 114942553,
+    "sha256": "47fa0a70dd230c037e070b3da2fb160b5c063261bc304d681ec58aea80adc4de"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet06_TEX.upk",
+    "bytes": 63347446,
+    "sha256": "19124a3de3f2b7fd6c95d30597abf29749ecb5dcf6b8ba6c9cb22f4121b946cc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet07_MAT.upk",
+    "bytes": 1187014,
+    "sha256": "e192706461d0a7d9f27c3dc4ce000175e1ff0faeed9217c1b72002af3050e398"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet07_MESH.upk",
+    "bytes": 39141227,
+    "sha256": "ff61a10709626f2f325df7358f9e9a6b4043db80626a18550a3ddabcd4821f50"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet07_TEX.upk",
+    "bytes": 18585056,
+    "sha256": "696e61a20a0d4df9755cca6bac576f7f12aa980f209b09895e14988b90825d40"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet08_MAT.upk",
+    "bytes": 2424418,
+    "sha256": "08ee8775e84997eab7f3357ab22ce6543d98664b24d95e0a2d6e4b2660509850"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet08_MESH.upk",
+    "bytes": 318854241,
+    "sha256": "a88a13534b8e2a4606fe0a6cdf1e4d99fae89e10754242e270a0011545ea4079"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet09_MAT.upk",
+    "bytes": 1731038,
+    "sha256": "7afed2837161a0c6e62e73108212c5fd9debb330de4be719050909b00241c472"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet09_MESH.upk",
+    "bytes": 91206056,
+    "sha256": "1078c33adedc1c4f4a6e204c70c4d14c78bbf477fdbb6256c9a637ebb76bf36e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet09_TEX.upk",
+    "bytes": 26416817,
+    "sha256": "2f43353b5730780d7eda6351ea89fd1be3e6a265ce1f39cd0fdabfdf216545ec"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet10_MAT.upk",
+    "bytes": 1690545,
+    "sha256": "840032b2e9121cfa70707d841c93fbf96ccf4bf95c25533b4efd124caa663cf8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet10_MESH.upk",
+    "bytes": 180812089,
+    "sha256": "039c25fda600960fc26c04b2dab16b90c57a548f2ce289481327431c1579be84"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet10_TEX.upk",
+    "bytes": 52950939,
+    "sha256": "a978eec5b0f9931b476ede7620a2cfd47271ee6fc15a0eba5a4ad030194b4b9b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet11_MAT.upk",
+    "bytes": 1894669,
+    "sha256": "2d2a4c7cb7ac37eef35d0a7e2ea09566f2a32be6d24d66355f254ce69fca4bb2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet11_MESH.upk",
+    "bytes": 160782003,
+    "sha256": "9266386454dd31d88f6a4c35aca818dbd596c49b996a8e40d0f9760bcc002c7e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet11_TEX.upk",
+    "bytes": 95814917,
+    "sha256": "3c5fc776c967a2e11d9e024bf9ca73fb98cfe7d532383612a36a22a6b0141f8a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet12_MAT.upk",
+    "bytes": 6143405,
+    "sha256": "5c1ad2d21fee2998d294229d4a491d92dafc67334c8d91c7c64d2ad50c048f37"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet12_MESH.upk",
+    "bytes": 104650692,
+    "sha256": "4a266c556fe6e72cf2f91bceeea4236b889696e476fa669bf911338bd562e7ea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet12_TEX.upk",
+    "bytes": 563225152,
+    "sha256": "1b6888a52613259bf28b461ca3aba60c684c3c9c3ee42d2013fa3560e061403a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet13_MAT.upk",
+    "bytes": 2203107,
+    "sha256": "45b4ca8d311e7da13c73eb0e69d603387515ec133af7f535080322e9274e6555"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet13_MESH.upk",
+    "bytes": 13824282,
+    "sha256": "305c47da43b2bc84f52c74c73fc3fd4745fc918a40f9eacf91d7c964cdcb2787"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet13_TEX.upk",
+    "bytes": 96193746,
+    "sha256": "52c59f07de0b72d9e857ad877e7233638f74196ee68f15e557bd412a5276735e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet15_MAT.upk",
+    "bytes": 3301109,
+    "sha256": "24fd11c0ca73cf988a26058799348c4daecce683c58565505ef25e991272f2a5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet15_MESH.upk",
+    "bytes": 84713407,
+    "sha256": "11c5811cc50e2c25c49937699811f9d5971d0fc7f7fcc0bbecfd1e0bed851750"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet15_TEX.upk",
+    "bytes": 327706853,
+    "sha256": "daee1cd834200ce1d102aa83aa5b705ff80f586b04f10a29d90dd64fc6ba750d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet16_MAT.upk",
+    "bytes": 4778890,
+    "sha256": "82d5327f9cadf21e4b768cdf39c625e1ea15299ebeff64df715058b84b0ca411"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet16_MESH.upk",
+    "bytes": 32492482,
+    "sha256": "456954cf1b768d3add93c2be9a86e6ca71857db4d090ed09bd0df5cc1981c5f3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet16_TEX.upk",
+    "bytes": 464201157,
+    "sha256": "f1cef5aee3aab9239ec299a7b02691034c8b4d95ef5c2e6042f43b67c9c92bf1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet17_MAT.upk",
+    "bytes": 2943727,
+    "sha256": "466443507444165b6863052b4c9451ada259f8e140853be16ad10785eba8ba84"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet17_MESH.upk",
+    "bytes": 17608384,
+    "sha256": "d2db2eca09a71d3eb5bcb1376537e3dd830fb3730ba33e1a73c01f12ff4dc102"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet18_MAT.upk",
+    "bytes": 4595452,
+    "sha256": "d6f86724b6f055f8d06f12fc3dd98a4a8573b504d8a8f18ba40ec98789f0e88c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet18_MESH.upk",
+    "bytes": 24669178,
+    "sha256": "39f4b80dfb376862099233eb8c9cd62b878120e3b5fc8eeef47c17f01534aa97"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet18_TEX.upk",
+    "bytes": 418381860,
+    "sha256": "3fb209644b828589bd5188e96fc0c4ba8fc65467a5fadca8dfe185bb1cc96044"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet19_MAT.upk",
+    "bytes": 4780769,
+    "sha256": "9766798ce92384842d854d94bb4a0fb6f837d9fec333260ac1951f22a2d8bd65"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet19_MESH.upk",
+    "bytes": 16614445,
+    "sha256": "287c572e73b6979fa65b0a0cea972cd950797d852d39eb96dec7e781af2bbe05"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet19_TEX.upk",
+    "bytes": 281043144,
+    "sha256": "0594c88f428f8e9a67e09d799e29fce8eabedb9bacc386fe455c8c829134eea2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet20_MAT.upk",
+    "bytes": 1217034,
+    "sha256": "79d35acdb778ac29711c7f9280c029cf83557610abe5a100fd71431061bd4660"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet20_MESH.upk",
+    "bytes": 43873212,
+    "sha256": "8377b2a56645e78c2dc41bbd42dafa9d108d4a0b6920764ef1f28e496ba2025b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet20_TEX.upk",
+    "bytes": 49322748,
+    "sha256": "4531034a591064d0121197415db20bbf587d7411bbe28fe41c8b338f5ff9d7a5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet21_MAT.upk",
+    "bytes": 4874739,
+    "sha256": "3c25a9dcda608161b78beb6cbe05321626826bfdc66ddf2b36907e2f48ab594f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet21_MESH.upk",
+    "bytes": 14452911,
+    "sha256": "1d3fdd349453afeadd58356a946982b1859f133c5b93f3e7209e7aea76ef611c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet21_TEX.upk",
+    "bytes": 375668672,
+    "sha256": "2e77ac6d36381cabdd53f3fca044712df0ad0b95da6b857fe5a6944be933f856"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet22_MAT.upk",
+    "bytes": 4521421,
+    "sha256": "43d7687fc0ae66e8d0fcfbdfeb55460eba7893153224e9b5c5c8e66155d9258c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet22_MESH.upk",
+    "bytes": 5556008,
+    "sha256": "2ee76cd957f15afdf85c056175c59f8194ea3f7778604eecd771688cd3482141"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet22_TEX.upk",
+    "bytes": 233043791,
+    "sha256": "472f4a18e5958da647481099dccafb2f34ec6e91b78ee54fc59da47f58d985c6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet23_MAT.upk",
+    "bytes": 4181375,
+    "sha256": "83ad75d3f0981d748645cbfbd3bfcc29c6873d9342be34906c727397bf7cabea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet23_MESH.upk",
+    "bytes": 21206082,
+    "sha256": "2da8ede2f3c48fd0ff8e4e0707b06437a06ac6fae289f0817841fc77964931ea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet23_TEX.upk",
+    "bytes": 197001139,
+    "sha256": "6a3798acf391d9d5af9ea5dd8176a28bd41f0217db9c55532709e7ab3595bbf5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet24_MAT.upk",
+    "bytes": 4194171,
+    "sha256": "b1c89af28dcf694e268a81670eda1884ba26653499df788f8112e59ff1e651df"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet24_MESH.upk",
+    "bytes": 33322043,
+    "sha256": "8ba2db6b5dc9ccd50959365fad46feff76dc9c42f5bf485e613cc808a7b9c2cb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet24_TEX.upk",
+    "bytes": 356323186,
+    "sha256": "037dee43f0601bea9de8d4ae4c682a1383820a8cc5cb268b931ecec4b49e9c08"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet25_MAT.upk",
+    "bytes": 3327599,
+    "sha256": "fb33158c166e98b6813886d78afee02139b134b5136a41c6886d6f64f9d82cdd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet25_MESH.upk",
+    "bytes": 80578685,
+    "sha256": "a0e7426f3ca6e30e3d8547919cacbe163a70c815bc283eedf0b8d8f25eef41ab"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet25_TEX.upk",
+    "bytes": 139332626,
+    "sha256": "94b5b9e71942f16fdfd32519754ee0d7b46181c6bcdd2367b7e3e02bb7505edd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet26_MAT.upk",
+    "bytes": 2265497,
+    "sha256": "7fd4cca2b45f576fc81629335f1a6b3f704e17d04c36d64354dd4cde898e7b04"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet26_MESH.upk",
+    "bytes": 40428975,
+    "sha256": "efe2b61a2f038be550dde2063529264a1beb5c4c6507093da5ebb4f6579786ec"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet26_TEX.upk",
+    "bytes": 84267427,
+    "sha256": "808ad907f0408a4401971222f19e9e8f8d511dc4614ca40d3863b5fc85d09820"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet27_MAT.upk",
+    "bytes": 3530033,
+    "sha256": "23bd3828a86226e17a28f624083c341cec8d051d32a774cddb73975065ecafc5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet27_MESH.upk",
+    "bytes": 51848030,
+    "sha256": "df14cecb72b7cd6dcc142f374e24c35a70e914186782a889f767063111b04d95"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet27_TEX.upk",
+    "bytes": 109814722,
+    "sha256": "ecd9b5a58ba7cd54499d34ec0815e9473c3160cd292eb22285098b9b16b862ee"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet28_MAT.upk",
+    "bytes": 4174759,
+    "sha256": "053b0b777b450707826618f3d0ad0e54099379a5062bbbacbaf9a8fe3924fa1b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet28_MESH.upk",
+    "bytes": 108498742,
+    "sha256": "f9b6bac73740e321c527cf0df9ac1565dcf5666b72b30962cdec8a206b9c5720"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet28_TEX.upk",
+    "bytes": 239958169,
+    "sha256": "b6784b04136ebc17dfb055fd7eb5cc970750a319a2b155374af65de85d10a27e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet29_MAT.upk",
+    "bytes": 124623,
+    "sha256": "78e41e75f2172d5642ce80289b1bf612dce2236cf24dd224cc234ffab48492f3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet29_MESH.upk",
+    "bytes": 3858792,
+    "sha256": "26716fcba918bc843596e0634bea30f243a9a49035ab4b8145cc5c98d6f29414"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet29_TEX.upk",
+    "bytes": 17805212,
+    "sha256": "41c8094c7e8606cf7df2e4fa60672a5cb4d204b777c9c6ec5194ebe257088fd6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet30_MAT.upk",
+    "bytes": 155373,
+    "sha256": "8ba94c4690014d63903d0ae616899d3776b97d7b7fe2bc14592422593b766744"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet30_MESH.upk",
+    "bytes": 1217785,
+    "sha256": "532ec306b90b6d113a927d4845a60febae61a4a58c351a52cb6d7f8589c3a33c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet30_TEX.upk",
+    "bytes": 11465197,
+    "sha256": "6a2e2c8fdf35c4785e8327d2df0f0807aaad385140909159aa82ecee10383ef6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet31_MAT.upk",
+    "bytes": 5983848,
+    "sha256": "739362112e2c206a68a869cd7c2125af15f1ca1e59a5921fb6902fae52ac9af6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet31_MESH.upk",
+    "bytes": 15577648,
+    "sha256": "e6bfb249d6605ed3fb27064cc428fa08f1a524ee3781aff1271dbfdaa267aed6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet31_TEX.upk",
+    "bytes": 238961705,
+    "sha256": "4d398abc337ebd61f40332937fea8520ef9717d2ed5fc23ad74a1c602a541dd0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet32_MAT.upk",
+    "bytes": 5662567,
+    "sha256": "b01881848589dfd3715ac0be2c0508bf7a7b3519cdbeb9f0553e9103678ae98c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet32_MESH.upk",
+    "bytes": 109940830,
+    "sha256": "a9afe2f7dcdb8d1be4c4cc7eafd93c3fe2ebb6c3c5683625c719e44e96111abb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet32_TEX.upk",
+    "bytes": 224190763,
+    "sha256": "fa6c2a16a15f8e324f7c30339d9f7e6bb2da6907cdba3cd768bb2520dfd274fa"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet33_MAT.upk",
+    "bytes": 92309,
+    "sha256": "328bfffc85a05df895d6718e7d303a6f3ae5a92ab78556155eaeff4d8e6ff3a4"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet33_MESH.upk",
+    "bytes": 1794973,
+    "sha256": "0bf94a187ff238b7320942a8eabf8450f8cfc3ac2c3bca174365d0c24f39daf0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet33_TEX.upk",
+    "bytes": 14191560,
+    "sha256": "06ba04ba2805f03bf6e0a82ff3c437b46d7ea8dd12bb3d425e9811c0094b89e7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet34_MAT.upk",
+    "bytes": 4202272,
+    "sha256": "db0128a9e09fea93973edaaa37063de86524234bbb171c53a001bdab2e4376ee"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet34_MESH.upk",
+    "bytes": 46485752,
+    "sha256": "1792f140db0da065edcf2bd5c65afd4fb5f641627a70bc7ce154de634482ea7c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet35_MAT.upk",
+    "bytes": 227674,
+    "sha256": "de25516834528ad4af8bfb29ab9a874f22bc683f0575885ba9d3ec10396f8bc0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet35_MESH.upk",
+    "bytes": 2685984,
+    "sha256": "f6932fc9f196ff72e32e52bf0387f7ad66921fb6ca96984f5269663c8b2368e2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet35_TEX.upk",
+    "bytes": 33969253,
+    "sha256": "66d31b47204c8aa961c39cc21a5150460189ab97b775630983cd052ce0b409df"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet36_MAT.upk",
+    "bytes": 235697,
+    "sha256": "9b6d2fde671b33b98e36ef2752baeae8a5756079ec9b60d84fb9c88f605d1479"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet36_MESH.upk",
+    "bytes": 4855165,
+    "sha256": "f2c78dbab7ff9ce501dbb7f2898b678c40f4568220ac1cfaeea93f8f8740f97a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet36_TEX.upk",
+    "bytes": 25683166,
+    "sha256": "5f0d98b5e7b65f73d5785f73c6761146f3d41020d6b1b625c253508e5be52806"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet37_MAT.upk",
+    "bytes": 169697,
+    "sha256": "dfc2a62ee48ccdd25af3de3701771a562c24bc0fabc3c2928ca3161ad0e2b977"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet37_MESH.upk",
+    "bytes": 5349679,
+    "sha256": "6f247d9b9d5731e1cb1f040c57a516d75c0f2bb75f71c49104fd87853ec2ab9a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet37_TEX.upk",
+    "bytes": 16995622,
+    "sha256": "9fd14c7d53831f20460380f17dc50b10ed7d5584bdbb2e007fe70eb3d6cc5e80"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet38_MAT.upk",
+    "bytes": 135968,
+    "sha256": "f6c6b9bf11950c17ac2e3144fcfe72ddc3f8781837e377283f7c7ab7a47b8f5f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet38_MESH.upk",
+    "bytes": 490860,
+    "sha256": "37cff78a12f82ca04c55e32cea495c7be632376bb7189fbd3f370cf8e32e973c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet38_TEX.upk",
+    "bytes": 17025707,
+    "sha256": "94359f7c97ddf23238a2d97dca7097a27abb439c8fc8b9cf2a041c0d59ead19b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet39_MAT.upk",
+    "bytes": 163547,
+    "sha256": "5dfac44a69d350e39839cf2a5f45eb17662b7cce8b6efb1eca0d51ea34af0f2b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet39_MESH.upk",
+    "bytes": 16936415,
+    "sha256": "826c92f6faae88f545d3b405cd666514c2c3fa5e7f7839d9bf56888d3b03e0d2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet39_TEX.upk",
+    "bytes": 14344485,
+    "sha256": "946e099956ffff87b828abdbbb37d7abce6d218a71e3db7c8f44463092cfcc44"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet40_Item_TEX.upk",
+    "bytes": 275032,
+    "sha256": "6a65e47dffcbd12b648a8e7e38cd8678b507465e144f172444e71b76e81f2e43"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_03_MAT.upk",
+    "bytes": 5176493,
+    "sha256": "a2e3a21b6bc098d93e28e30bd8f58ab2fb803f31c711ba52fef14bf4d6fccaac"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_03_MESH.upk",
+    "bytes": 19444564,
+    "sha256": "ce233adde7cf515add7fc5ac0100f358368b1de855fbb6f5ee52278fa6c926a6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_03_TEX.upk",
+    "bytes": 345199753,
+    "sha256": "5e24ee04d8116bbf75db04ed4c3acaf3eaa60156d74fb64338ce03c2b4acca54"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_04_MAT.upk",
+    "bytes": 3515169,
+    "sha256": "0c8e1d3871282215c9fb32aff91e8be224dad92ef2f6460c2f585baced1fdd6b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_04_MESH.upk",
+    "bytes": 11475285,
+    "sha256": "b3ff8988225d7ff03ad27a8f3cd46cd0800c90c6d42e8ed18734bcc1851ade41"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_04_TEX.upk",
+    "bytes": 430530170,
+    "sha256": "d4c28f4895cc9e99b95f2012c7130069d64d2516001f08ca17dbeb2e047f92e7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_05_MAT.upk",
+    "bytes": 3062823,
+    "sha256": "ebd6b51e1f1bb299fa07a5be5736a51a1f0deafeef9b87f9b6d894e03f1152ea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_05_MESH.upk",
+    "bytes": 17167904,
+    "sha256": "d50d488ccd8e4a33d9c13e34ee3a26e81a29390db8f35f576d74b9314d5c7bf6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Halloween_05_TEX.upk",
+    "bytes": 261216752,
+    "sha256": "14c9e5b4c7467d2a10f0c4bf934a1377603933ebac88f2fb5975a3334c8032a3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Spring_01_MAT.upk",
+    "bytes": 3397289,
+    "sha256": "785f993f7e817e1ed3ea80cafb165eeccf811e1639f4589304f1d4a35bd3b55b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Spring_01_MESH.upk",
+    "bytes": 18801201,
+    "sha256": "f738e814e702d5ce1f01bec81baefb7b0388678a9c0a36e2cb55103c84495f15"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_Spring_01_TEX.upk",
+    "bytes": 288996276,
+    "sha256": "cfdab740a344eaaf2027ae7036c24d18ee5f875f704ce1d2ddf79544e9bc8a83"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_SS_02_MAT.upk",
+    "bytes": 2797457,
+    "sha256": "0f6dcf03927f89677ce305256b114c69f97ff00c454dbfd8a8c8a6645e316413"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_SS_02_MESH.upk",
+    "bytes": 51339998,
+    "sha256": "b807b0d961aa0ebc15d0916df8c1e114124dd7a1264de97a1d0aa7642127abb7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_SS_02_TEX.upk",
+    "bytes": 185782366,
+    "sha256": "8c70c99eb9873991a5dec79bfcb5742f6d307856640a4b7834761f1b275a0e77"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_02_MAT.upk",
+    "bytes": 2879770,
+    "sha256": "874764f9748b707757d8b630c7c7c9520198f554a47cea5eaa2782f149ce6140"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_02_MESH.upk",
+    "bytes": 13026482,
+    "sha256": "bcf548221054dcfc5b5bb331c058394c5cefbee9934c74238dc9a0b8d58070fe"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_04_MAT.upk",
+    "bytes": 3303491,
+    "sha256": "c68174b4330deb4223f54fe377fd611d5ec72e35739bf3d7a471cf17366faaa6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_04_MESH.upk",
+    "bytes": 10452202,
+    "sha256": "b4e39ddd7640f4082057acd41da5068f343d224a5c2f64d913ed429236d51ede"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_04_TEX.upk",
+    "bytes": 460478014,
+    "sha256": "d07473adfe72d128ec815cdbe00c17f320a20965a2516301cbe5b73523c8c6a5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_05_MAT.upk",
+    "bytes": 3645300,
+    "sha256": "b54cc67f6c4bc08ce75cbce9c049314963781d2be98509cef7076b4ec3e3b19a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_05_MESH.upk",
+    "bytes": 42636887,
+    "sha256": "28fb9b7d93509e1e2f90f96df76d9f13dec844beb1010aa9b92c7e6493fd2722"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSet_XMAS_05_TEX.upk",
+    "bytes": 238322121,
+    "sha256": "a7837b035c832b3bdd2e88657084e724399dff35e80ed4794614535abcf2f446"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSetPSN01_MESH.upk",
+    "bytes": 240310137,
+    "sha256": "81e52bdb6d9304f74cf941b54f94fada4887ab9df0ce3aaa49579d1b5de3ca58"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_CosmeticSetPSN02_MESH.upk",
+    "bytes": 103175686,
+    "sha256": "d4d442fb165145696fc61ef0eb3440f076a07d45062df990049ca31352135160"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DJSkully_COS_01_MAT.upk",
+    "bytes": 312991,
+    "sha256": "27a3784a70212c348eb2453e3c453a9ab8bc421297a84c08c58fcbdfe60ba390"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DJSkully_COS_01_TEX.upk",
+    "bytes": 10660247,
+    "sha256": "d33540e41413e779507443cff2a6b3919961f26210f0c2a60ed99e1ab6b976f7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault02_MESH.upk",
+    "bytes": 26003193,
+    "sha256": "f810ac352fb4956de2160ee713ec768a8569ef22e1cad4f48c945d49fa5ce6a9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault03_MAT.upk",
+    "bytes": 1275630,
+    "sha256": "2e0ad0246b3490e2b87d12a59291f8f24b177e071002acf6668e6be253e5e8ad"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault03_MESH.upk",
+    "bytes": 141,
+    "sha256": "ac1957e53fa5a21e7c102e7e78982e5b1850b92fb7a7aac7d5dc8651a8c1be13"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_AR15_Test_Skin.upk",
+    "bytes": 343826,
+    "sha256": "ec679d202191d301ab46541035f9021e507db24dff7a793ba3ea80336f936bbf"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet01_Item_TEX.upk",
+    "bytes": 25276140,
+    "sha256": "e59366990460db46bfaab467df8e8d292dfe44f1c2e7be686f420f23f1835fe0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet01_MAT.upk",
+    "bytes": 18832059,
+    "sha256": "eb2d5fbe3cd5e7c9b99affe334a9c626d0078d24b8b1761cadebc7da8bd62d17"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet01_P01_Item_TEX.upk",
+    "bytes": 10001315,
+    "sha256": "7f7d97c8aa8140c179e4a9ca57ff69dd7e8f5fb3d2b4de75ddee663f49c6b80d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet01_P01_MAT.upk",
+    "bytes": 11181645,
+    "sha256": "544cd31748afb354a61d5a0f6377cf11c52cf9ad17e422710bb7ef5ef9ee0bc5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet01_TEX.upk",
+    "bytes": 198898177,
+    "sha256": "14a9bd0d51ef08d0de1084d7b7cb972852341411d55d3cd4e7cb4e7cd2f5417b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet02_Item_TEX.upk",
+    "bytes": 8923373,
+    "sha256": "3ba28ac682938197f98647ec57c044736916cf80a8e635c555306e95a7f46019"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet02_MAT.upk",
+    "bytes": 7491153,
+    "sha256": "f1b1b01e51f597b142ded1ac42cf8d410b0122ad4d16802cdb60e47b7750b41d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet02_TEX.upk",
+    "bytes": 25097853,
+    "sha256": "e3c26ee31ec50d58a9486607944d8261e33bc336f5fbe5710e4c3088d7652239"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet03_Item_TEX.upk",
+    "bytes": 33624535,
+    "sha256": "f56b672bf4b1592f46e2fd40301c89dcd8daf4d58306159500d1101ab4a7e8ae"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet03_MAT.upk",
+    "bytes": 23180938,
+    "sha256": "e3e60a5bbfcb9c159c193eee0c4c9ac80bae97286307d03f890ef4631135565a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet03_TEX.upk",
+    "bytes": 256019488,
+    "sha256": "6410128c4e0e578e126c5ed9b400ce0fc9ca6f704aae97304ba8a507ec6dd280"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet04_Item_TEX.upk",
+    "bytes": 6490899,
+    "sha256": "ceded2f251dc26c6946647a4f703a74a5b48912d065d7cd0c94f24c9391c7623"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet04_MAT.upk",
+    "bytes": 5205952,
+    "sha256": "0d4862e01ea9ab860c53ebd9957ea73d5994df0d789089221f1d3d544d0fce78"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet04_TEX.upk",
+    "bytes": 40070374,
+    "sha256": "0a80a701b3cea3db338da326d5ab6d1159cb3e36493287c881c9fe3ce8aa9fd2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet05_Item_TEX.upk",
+    "bytes": 10967859,
+    "sha256": "8fb401ad9721538a1dc5453343278a4e46f81a380c827debfabbc6a415f9fd68"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet06_Item_TEX.upk",
+    "bytes": 9284637,
+    "sha256": "eff3ba1565bec08600c0bf02341bb130d8a48c1442b94cccc872a7129b72e91c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet06_MAT.upk",
+    "bytes": 6669085,
+    "sha256": "f1861e640e9b2c9f4e2f73ab1b160c0fa6a70478209343af4b059a52da688850"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet06_TEX.upk",
+    "bytes": 38689424,
+    "sha256": "25422c55fe3fe674070f981dc87dc55cf98bc6241559496f58fb698c140abbac"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet07_Item_TEX.upk",
+    "bytes": 8960281,
+    "sha256": "269bbb4ebeb518bfd47340010be08dcb267502ff22711b513222c2cf2e7dcdd5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet07_MAT.upk",
+    "bytes": 6670456,
+    "sha256": "2accb2907fe1aa9027e1fbe3410fa8c3438260984ad400ef10a187e0950f0146"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet07_TEX.upk",
+    "bytes": 81142080,
+    "sha256": "261a88bb450c688a81440dafc33585e16a2ea6cdb319e0d85ebe775183e69b33"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet08_Item_TEX.upk",
+    "bytes": 5831382,
+    "sha256": "57dfa6ca44aa3ad25ced09733aabb7adb80105a71af8666ad9ddbfb7c9c78310"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet08_MAT.upk",
+    "bytes": 7470677,
+    "sha256": "cac558b421ad060c41b54074474d9bb7f776514e29bb3030e3deaeff4265b4fe"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet08_TEX.upk",
+    "bytes": 63946019,
+    "sha256": "75df4677434fc73ca71071355148131b6173fbf476e1861fee76a0bf80d3248f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet09_Item_TEX.upk",
+    "bytes": 10668786,
+    "sha256": "ae6e63f4c9b9b57f82da65d7d2b25ab74bc7b367dbb467464de4f99d0eb5915a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet09_MAT.upk",
+    "bytes": 8955717,
+    "sha256": "973ac9b409a09fa7188014aa30e7d11f265bfdfab369d3295b53c4676d8cef9c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet09_TEX.upk",
+    "bytes": 84962381,
+    "sha256": "05a8952fd1fb2bc7722243c0486ee9024765976c219c7873f8f7a0562a7a9576"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet10_Item_TEX.upk",
+    "bytes": 8663761,
+    "sha256": "ad9d837f2fa3cc1d95f1151981176aa827325d3d58f6a4c93616cb23ff2a03bc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet10_MAT.upk",
+    "bytes": 7163692,
+    "sha256": "b3473560e09eb917e979f42b4a8115adb4e20a3ec89cb79bf8c61530169826b3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet10_TEX.upk",
+    "bytes": 70507256,
+    "sha256": "828d2550019c39becbf42631688081bae690bc556c3855507cc97aa34bec74fc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet11_Item_TEX.upk",
+    "bytes": 6171489,
+    "sha256": "73856c9c02863afa5181769bf6ae99e82a7c3286ccefbe0571eb4507c11ec0b0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet11_MAT.upk",
+    "bytes": 6134192,
+    "sha256": "7f69b408ab208cfef95c70caa5ed63581c9776d44b9bd3e889a2c0429c94e305"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet11_TEX.upk",
+    "bytes": 23368964,
+    "sha256": "f7646d61b9d94dea1681ce7c49207a5b940f71e028a752050f201685be0afe39"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet12_Item_TEX.upk",
+    "bytes": 7509489,
+    "sha256": "ceace63c8bc375dd2c215b55b9ce2188a69c3c2e9d193d9661fdd47d616d0e33"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet12_MAT.upk",
+    "bytes": 6053207,
+    "sha256": "ecb7702a7e840d24d7ad88225d11dfef08e16ab60530bdba52dc5690de945e9c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet12_TEX.upk",
+    "bytes": 143936098,
+    "sha256": "f6e7a588034acfc3b00634723f2de54939a659eaeac986bad4b595c4b520326b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet13_Item_TEX.upk",
+    "bytes": 9129219,
+    "sha256": "7db6ae82bcd75469e1dad5286df8c48499c3093ec047c55be6212d716d02692a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet13_MAT.upk",
+    "bytes": 8681177,
+    "sha256": "25f73244beddffda3d169d2cdf364293d8c696ad870900b619515bf522e9ccd8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet13_TEX.upk",
+    "bytes": 83544930,
+    "sha256": "fe29e9eac3252a853b441ac430bfd81c5c872338c1905602449fffaf7e14f8f5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet14_Item_TEX.upk",
+    "bytes": 8195535,
+    "sha256": "176449c0018223ade2b9df17911fed6e4426cf7228a3347e1b193940225db431"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet14_MAT.upk",
+    "bytes": 6499274,
+    "sha256": "b7ef12fcdd681808455afc71850f87e66598f21bee2c2074a8bc2f2d266992b8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet14_TEX.upk",
+    "bytes": 38031348,
+    "sha256": "f1e950d1bae4bb9f8ed107db675b221577c1abb590705892c9f4964625ccd820"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet15_Item_TEX.upk",
+    "bytes": 4980063,
+    "sha256": "2348645be8099a3b2cb45a1e70d780ca69336886c6f67625fb0f4f0082c0a122"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet15_MAT.upk",
+    "bytes": 3728388,
+    "sha256": "02b4ca857eb3f1036f2b498f8dc429fc66df8cbcad92e988a819abbd3498068e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet15_TEX.upk",
+    "bytes": 46400894,
+    "sha256": "71817fdab2d25eeac81ae074a27a870fffd05784b5c5339a413ae592644ebc1f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet16_Item_TEX.upk",
+    "bytes": 7213707,
+    "sha256": "ff31b2775bd460ee6e3e0319ca5b41cafbdd20f233d1087a9b663c0930c647a8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet16_MAT.upk",
+    "bytes": 6214929,
+    "sha256": "1a0713ce59b42f34a6f67eea9c251179ef125d7ed8d7104fa694ff1fd14b1dad"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet16_TEX.upk",
+    "bytes": 113731846,
+    "sha256": "ae99010bce1ea617bbffa993796ee233eb376919a753d524b8209ecac70709b7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet17_Item_TEX.upk",
+    "bytes": 4368811,
+    "sha256": "d2889bb2fb7e36eedbe51407346b9284bf249b65cdefa085fb919471b265f7b9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet17_MAT.upk",
+    "bytes": 3645354,
+    "sha256": "cce8314f1e5dc69f0ae0f5f5b35724367b12212f44cb9246474fe29bc1e8e17d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet17_TEX.upk",
+    "bytes": 20807264,
+    "sha256": "409168df330d3c8a330d3f27d17155b6a5fc0d6b2946a11c256ce692b40e3086"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet18_Item_TEX.upk",
+    "bytes": 21493858,
+    "sha256": "f1846aa4fb1de51308f759cbde6ff4b23337f2d7b917e5b287d7b54f607a1eaa"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet18_MAT.upk",
+    "bytes": 21474580,
+    "sha256": "29b327bba0618c5d3239fc988b9d9a3915d51920ddb46badd891ef978327769f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet18_TEX.upk",
+    "bytes": 290400102,
+    "sha256": "e92c99b096ad1bdc7fd8a16e0dd2a611953de43d3e637a07971a0f7655a30906"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet19_Item_TEX.upk",
+    "bytes": 21269738,
+    "sha256": "a3e7251748370b8482ea414520a8ac7d2cbf3f3c8f55d079a97aa21b173cccbd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet19_MAT.upk",
+    "bytes": 16899297,
+    "sha256": "dd341ca24c2685aae9eac52e6afcadebd9adae18415d28e121b35224a05df404"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet19_TEX.upk",
+    "bytes": 238963785,
+    "sha256": "98dd137932b0b6f2963f40ad3592b32a9ba99d0f0c523e8b0929aa804b4f390b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet20_Item_TEX.upk",
+    "bytes": 14389117,
+    "sha256": "1fc88a66ce65eacc08f7ddf206fa0ea3b0c531eae6dfd7585a870ebe5c4ea04c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet20_MAT.upk",
+    "bytes": 11368364,
+    "sha256": "1be3081296bfc4a03d32366b01464346e1b51bccada2d224208d25ab83ac8c17"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet21_Item_TEX.upk",
+    "bytes": 13600055,
+    "sha256": "f3366ef03857c6f3965732800921fe45d6bf7110e3d0209af749bedcf5e75dc6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet21_MAT.upk",
+    "bytes": 13939437,
+    "sha256": "5a0b0ccdea094b6978d098f6626f8ab167f3de6becc713711d2345713eafe36f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet21_TEX.upk",
+    "bytes": 164628427,
+    "sha256": "604860be554cae78b5ffff20401dbc6c3d76013c2d54e6c7adcd9214d34962a7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet22_Item_TEX.upk",
+    "bytes": 12087066,
+    "sha256": "a30aacee41986d2bc66cf6e02774846276c870bc1188b912929ef1afecc23547"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet22_MAT.upk",
+    "bytes": 12873466,
+    "sha256": "0d521147262fd445a53ec77a3f6a877dc7df8013d03dc993f9ada62b5c6c9f89"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet22_TEX.upk",
+    "bytes": 128803558,
+    "sha256": "07e93f0c8ab734eeb48d1418013fbd0e752c3553a3c435d59fa7ca5a769821c9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet23_Item_TEX.upk",
+    "bytes": 13497695,
+    "sha256": "eaeca5d395e92d0c0957436858cb2bed0787f9f21e9e751303029c2009dfd222"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet23_MAT.upk",
+    "bytes": 9139371,
+    "sha256": "55e8dfa06b247487d5877e287959610b0121340c1a7fe45c765728e82dc212eb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet23_TEX.upk",
+    "bytes": 170115511,
+    "sha256": "425093deb298594ab9e1ca7327b8f3a7bd8674f2b183ec7064c78b26e85216de"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet24_Item_TEX.upk",
+    "bytes": 12462329,
+    "sha256": "6949a4ab17d049340d3a24d075411c0b9c3ef78e8bbd227176bff19711a68e28"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet24_MAT.upk",
+    "bytes": 13296132,
+    "sha256": "ca5de4f167da2216ac79dad5bc696760b10811d6ac274e5f7d2ecee760982253"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet24_TEX.upk",
+    "bytes": 135330650,
+    "sha256": "ebc13864f6a6b599afd3f02a854ce25422ee68d25b53c2cf38f7f6e06f52a15b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet25_Item_TEX.upk",
+    "bytes": 12735731,
+    "sha256": "31a58c5330a31b580f8f9bb7794581817bc448361f0600efdbc227bf8cae77c8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet25_MAT.upk",
+    "bytes": 13008295,
+    "sha256": "16dc0f42739aec389ae45668b2fae239cc0e40f221be76578e6511e0f1e4cc5d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet25_TEX.upk",
+    "bytes": 320840997,
+    "sha256": "8d87e2cb4db5007af7b427b04fa98f28430ca04df3f9ab37f121ba7d0c62adf8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet26_Item_TEX.upk",
+    "bytes": 15708869,
+    "sha256": "6ab312258355b23d3252607e8403767cedd4a53cd9a1c74f593f077c4264625d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet26_MAT.upk",
+    "bytes": 17511594,
+    "sha256": "1ca591ac915b5115c54f2db9b705232ee9786c67f09de139bffd8f47de5e06e7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet27_Item_TEX.upk",
+    "bytes": 12670343,
+    "sha256": "dd44b3d64c466fd0d0df85913f58d321bcaa302ac2c9da9b660958122d56fade"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet27_MAT.upk",
+    "bytes": 13192905,
+    "sha256": "712271af2d5962a04c96c87d240203a2b608195e67348406ec71c2ef1a627e71"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet27_TEX.upk",
+    "bytes": 352178293,
+    "sha256": "1edf6676d16f3570b9f938b5f20283af60eacc11fb7b45f7044341d2431a0166"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet28_Item_TEX.upk",
+    "bytes": 5904926,
+    "sha256": "843ea5b66450f3a167ce553c793d69f8147edecb33a2c674dd2f68d633f2e495"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet28_MAT.upk",
+    "bytes": 7053353,
+    "sha256": "252bddf8f8dcbe068544ae6800b6c829aab222f9174081d757c107e6b9a8112f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet28_TEX.upk",
+    "bytes": 310755714,
+    "sha256": "ffaecacb6d2814b383f4aedcf0b40b2f265227d36549d847f472f5b45a406df6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet29_Item_TEX.upk",
+    "bytes": 2793042,
+    "sha256": "a2b1a558a7dfcb364177322d500108711f07e800624494bb3fdf1c42f769061e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet29_MAT.upk",
+    "bytes": 3350870,
+    "sha256": "beb8f0cfe72c1a1febac7a80b976307004ca7e2b4441c8932202050481012a1c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet29_TEX.upk",
+    "bytes": 152688172,
+    "sha256": "e7a365be3e533438112197db06a51f040ecd086e0a161394c7d79218eb653967"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet30_Item_TEX.upk",
+    "bytes": 1694548,
+    "sha256": "7e4ab68eff70be5092701da64306fff5577741ad21fd3df8a2d489cd6cbdc88c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet30_MAT.upk",
+    "bytes": 1474148,
+    "sha256": "ca6b9580ea956572b9b1723cc8274a2227e91f1d524590845b6a4c45f495cf25"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet30_TEX.upk",
+    "bytes": 66033663,
+    "sha256": "89f815a4b811b2eaed86f30da69871e7e7e8534bd066faf16dc8493b0e2c7996"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet31_Item_TEX.upk",
+    "bytes": 5628757,
+    "sha256": "6edb3b2e9e7977245a6621ddd313aa5dc2fdabd8c82f43f024f72c94b68e3eb2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet31_MAT.upk",
+    "bytes": 6249475,
+    "sha256": "d4995075d4594ad0abf928ac031e93d469ed122b58015e7744ca872923f2c978"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet31_TEX.upk",
+    "bytes": 124219129,
+    "sha256": "15e7ec4c461f3d5be2480e5975fe23ef0c15c188992ee4022aa9a63933d02548"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet32_Item_TEX.upk",
+    "bytes": 1642758,
+    "sha256": "e3ea4cf18e0d8ee2fed715164a9547c9534a4fdae02b570f701e34005a14c3d5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet32_MAT.upk",
+    "bytes": 1421436,
+    "sha256": "d088f35ecc54efed683d1fe058ebf8ff0299056f156e12e5fc63f28831dafefb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet32_TEX.upk",
+    "bytes": 78927016,
+    "sha256": "70210a50ebfd4d2e4815b39e6ac21938a9f2250f0279197e6f074c545c4aadec"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet33_Item_TEX.upk",
+    "bytes": 1710638,
+    "sha256": "915ce0192b41142f1bf8d7887ab9d767fa20070ec43059da9e5455574324ee76"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet33_MAT.upk",
+    "bytes": 1623620,
+    "sha256": "3108ffe6c8b586df1a7ab933bace4c8f067ee0b7da24cbc4349501cbf0f90360"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet33_TEX.upk",
+    "bytes": 78656725,
+    "sha256": "4866b74e4ed583ea3671edfc6d449646b8142d0d354dbf00056ba08cc7bd91e3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet34_Item_TEX.upk",
+    "bytes": 5794106,
+    "sha256": "870fd165c831ea98c2be82a1e87561cdec071075cc3cfc6e41135a559e6b5f85"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet34_MAT.upk",
+    "bytes": 6137378,
+    "sha256": "b7ecb53fd4b5bca0705494ccbf5ed7b4a10b5826ed7bac887f6532c1183b7373"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet34_TEX.upk",
+    "bytes": 234718261,
+    "sha256": "9aad195aeaf31b766677aeec04ecad6fc3b6587f720916e0cfd12b74039d8836"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet35_Item_TEX.upk",
+    "bytes": 1898138,
+    "sha256": "3e7879783a46b7c94025ecab3f319d31cc6d19dfce55cb7488706b536d2e9ac1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_skinset35_MAT.upk",
+    "bytes": 2018011,
+    "sha256": "40cad3e007b7e34bceb2bee265cad4ab753e4e7310d4de0ff96b5015d92bff56"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_skinset35_TEX.upk",
+    "bytes": 72314045,
+    "sha256": "4bb1f21466cfd2c3fa99facd6caca25256949305425f5cdf51c000a8a9467ae2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet36_Item_TEX.upk",
+    "bytes": 1893629,
+    "sha256": "11de515d1062382e2462deea2e855c0f7b00f033ee5ea71543534b55bd0b1d34"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_skinset36_MAT.upk",
+    "bytes": 2058437,
+    "sha256": "0d71694dfec6a930041f9a6062526a7f1fe31cc576478b3027cf97c7d260af78"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_skinset36_TEX.upk",
+    "bytes": 79917835,
+    "sha256": "f9925472334a70dc3d4dbd646bb12c9ef194c8b2335a14f80a188f46abd95954"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet37_Item_TEX.upk",
+    "bytes": 3471382,
+    "sha256": "a3a9008d52ce05503930d04b50881492273afe69307185efad429e36da7daf8d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet37_MAT.upk",
+    "bytes": 4542672,
+    "sha256": "6af732555ddc4181933c44113cf0a5f1ef379a77e67ab2f48852d4ea98e09ed4"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet37_TEX.upk",
+    "bytes": 166081506,
+    "sha256": "8802489c063cdbc6c668195183904afdad96bc98b1de4049397c4864dea3db21"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet38_Item_TEX.upk",
+    "bytes": 5626122,
+    "sha256": "673e43cc81ef454fe998cea26f9baf05ef8af24e9a75e7bbf78d668ce540bc10"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet38_MAT.upk",
+    "bytes": 7526305,
+    "sha256": "30aeee45311a45a7be062a1f057b4839ee5fe082b9a42360ae16303dd6e97965"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet38_TEX.upk",
+    "bytes": 266249430,
+    "sha256": "c6fa963d64423f3642dad6c799d9a997337f2249783f8f0781a2143b0ce44f5a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet39_Item_TEX.upk",
+    "bytes": 1728810,
+    "sha256": "341acee8e90964a11a88358cb26b4add63fbb585bf0227e441e6b56a06cb1bdf"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet39_MAT.upk",
+    "bytes": 2196167,
+    "sha256": "53486ba34d73834c91c36cc96e595036a5958cc7fd2d2217cc2103d7da5df746"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet39_TEX.upk",
+    "bytes": 132866375,
+    "sha256": "f43a89aa704f92a53b2907f123b65150e79c7a2c5ab6eb107fb3e51350de724b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet40_Item_TEX.upk",
+    "bytes": 8616961,
+    "sha256": "8361dac0e1dc3f37b6aefdaee580ca444128a9f0c2ffb56bbfa3cc1f51999847"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet40_MAT.upk",
+    "bytes": 9811934,
+    "sha256": "318bd9fedd46959ec3561f4209e736aba522c953cbe9388043594f3bc06deb81"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet40_TEX.upk",
+    "bytes": 87421170,
+    "sha256": "ea21ad372d3744b9067cbb1ee398bfeaac7336bca021987fe06431a83318ce61"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet41_Item_TEX.upk",
+    "bytes": 1846141,
+    "sha256": "26e68256b9b79f60dc517a3bf8836fd3dcc71ef69486133718a6e9d5e986261e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet41_MAT.upk",
+    "bytes": 1717955,
+    "sha256": "c2f82e4a54d25491479ec8fffcc66041c44203b4b24a0e01e6156b47564a60d4"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet41_TEX.upk",
+    "bytes": 79062188,
+    "sha256": "4e049402c5c09924e15c939e898bf191a743b1796d6fa5e4a00637803d283dd4"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet42_Item_TEX.upk",
+    "bytes": 245631,
+    "sha256": "ca2d52db6e4702e2e8e0dca6496bb645032f08950ac0d7f040df1a5afc9f1722"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet42_MAT.upk",
+    "bytes": 291485,
+    "sha256": "bd331f6b000c93df1dd6a61a81ddeb161571bdf20fe4d8b64536aa4bc4afda87"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet42_TEX.upk",
+    "bytes": 9530990,
+    "sha256": "c1c86afdf84fe9abfd7bd7033c10958b2e78991e0bc7d1ddd74542bf4b065c3a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet43_Item_TEX.upk",
+    "bytes": 5698844,
+    "sha256": "96741fb0903d987f2b0abafa1b4ebdca20ce142df951f9c36c7b13312e4070f2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet43_MAT.upk",
+    "bytes": 6990523,
+    "sha256": "214690d651e4474a9a539d0650ec37ba8c7a609fb149fec05419a042df8362b3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet43_TEX.upk",
+    "bytes": 421084125,
+    "sha256": "bb6752fbd63ef963fefc3f0dc73ae0ce5fc8aed860b364eee38003fa9af15ae1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet44_Item_TEX.upk",
+    "bytes": 286466,
+    "sha256": "32ff8469ee628d51dbedc24c294836a1d16712b6ab6cdfc4f2b5d74e006cb7bb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet44_MAT.upk",
+    "bytes": 423042,
+    "sha256": "35bc95150cf54e00c393fd7b24f9cac643cf530b4e32ec47850f48a0a275c31a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet44_TEX.upk",
+    "bytes": 20247568,
+    "sha256": "5da66fbb02b2756daa85079c58efb7c7f7726935e74c8ff25806c10cb45740cd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet45_Item_TEX.upk",
+    "bytes": 1988401,
+    "sha256": "90c6a24fde60d86373125e959dce2e95694efe3d1bd46a9bd6464e4442153b2d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet45_MAT.upk",
+    "bytes": 1755687,
+    "sha256": "7d8443141edc45a23f8aec288a8f76f28e9abb3f869807cf625723fc89298987"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet45_TEX.upk",
+    "bytes": 257953574,
+    "sha256": "48d327facdd3d8aa1c959b35b910969ff7ac9d5b37db88ab536a0ead25138d7f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet46_Item_TEX.upk",
+    "bytes": 1870560,
+    "sha256": "bc674f842a4aa01fea789aae9a171e141b3fd356d38622aa077f2881dafc41c2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet46_MAT.upk",
+    "bytes": 1423549,
+    "sha256": "426f06736d9c33e37d69de92f5adbca092ad649101ae124ed63293fd27d09b30"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet46_TEX.upk",
+    "bytes": 258240490,
+    "sha256": "48e22d23ecb2d4f0f64a488989318648e6fbd3e54c11445f640aa36955bcffe1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet47_Item_TEX.upk",
+    "bytes": 305834,
+    "sha256": "0608cb58be305ffc2c4585993ba0f6a8f25640d4dfa6b1973ef0731d40d85d5e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet47_MAT.upk",
+    "bytes": 463998,
+    "sha256": "f48b11faf01654cab64aff79402791773c2f06fc4a3242ffd0e613adc163c803"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet47_TEX.upk",
+    "bytes": 20798448,
+    "sha256": "cdf914ead17bad50c08ad98221566f4917ffea438d37938ce1973b0ae6872f28"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet48_Item_TEX.upk",
+    "bytes": 5636582,
+    "sha256": "f483ba117a735f86407688231dd250bea54539f659570e6ce2dc055cf35d6070"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet48_MAT.upk",
+    "bytes": 9229068,
+    "sha256": "92615a3aa8b0dc05a097db9d767f350a0d3079049125fd507a90de7e8241eb47"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet49_Item_TEX.upk",
+    "bytes": 1885813,
+    "sha256": "6936c24590227a05130b16e2368d7913493675748ce9d5b55bb4bf9fd80e5604"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet49_MAT.upk",
+    "bytes": 1949718,
+    "sha256": "1625faa58a906570674082a428f21db1f200079ca88ac3425cb359b2e332553a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet49_TEX.upk",
+    "bytes": 548571774,
+    "sha256": "ea8b3f00f8e563c3b59989287dd81a496ff517ae6557b947afa28dfd58d8b5d0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet50_Item_TEX.upk",
+    "bytes": 1799608,
+    "sha256": "adb285da35f2c1e77fa1110fe32fdc4411ddb03d36396816d9a5eea6d03343b3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet50_MAT.upk",
+    "bytes": 1660850,
+    "sha256": "67b05cbdbc4f674c572c8bf753962a89eebf14e704c6c748574d98b163cc5c61"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet50_TEX.upk",
+    "bytes": 316718314,
+    "sha256": "d284011c75990e319255fa533e37c3a57496b1093b43aaeb6f335cee540b3484"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet51_Item_TEX.upk",
+    "bytes": 5719379,
+    "sha256": "41a1f9d33ee592251e27c4def11c90634c62a1b85de8773d7810d4b7d34e3a2b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet51_MAT.upk",
+    "bytes": 6293563,
+    "sha256": "a6a5f331e68f39d4389962a4d7f3c7619fdc9f4889904dfd070a5d94a445408f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet52_Item_TEX.upk",
+    "bytes": 5813920,
+    "sha256": "d3f56ff9bab88efd35ed96c298ecaaa9ed8640d651d4a2b3e7b8c28e88cb547b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet52_MAT.upk",
+    "bytes": 7863006,
+    "sha256": "091d35e4ebf7d225a60a129c82762ee71dcd71676955e7943c3951e5573fab5f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet52_TEX.upk",
+    "bytes": 322176690,
+    "sha256": "704a192448e3644593fb57b1bc35a5b22d4e00d5946381af498f55dadf638560"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet53_Item_TEX.upk",
+    "bytes": 1952015,
+    "sha256": "1a531d03bff9026f0a2baf68ddf748c046d9533c6b1b8456fc6239732e190ddf"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet53_MAT.upk",
+    "bytes": 2457455,
+    "sha256": "885f26fff9c9fc45dd57b8a0896c72839d53ecd899d06fa7f3826e813163bc31"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet53_TEX.upk",
+    "bytes": 359839150,
+    "sha256": "171b85356368473ef57c7ced8c6060b57654a8a26859ada372f48ec9b3010816"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet54_Item_TEX.upk",
+    "bytes": 1788827,
+    "sha256": "20fa2df282dafaadfceb42b91123441495d34450d6d35c053bb41504a4d2f5a2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet54_MAT.upk",
+    "bytes": 1982554,
+    "sha256": "c0b1cfeb258d76bc587ef17ab18dac0ce1adaccaabfadf8a4e2a767923a01457"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet54_TEX.upk",
+    "bytes": 244589750,
+    "sha256": "43df8d6f751c675e80950c43f270fec2eda64c9f2439c32433032925d7ff0a8e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet55_Item_TEX.upk",
+    "bytes": 1675181,
+    "sha256": "ebd15eba38c1863cad60564f96dde860451648f8cd28ab8e47ac2937efe5753a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet55_MAT.upk",
+    "bytes": 1866880,
+    "sha256": "eec2a73a33d52e759243e1674c809870d6d72d78102b0d63f286925f0fb1b80b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet55_TEX.upk",
+    "bytes": 205049711,
+    "sha256": "cb54275245843c317dd70a7fb0d279c6fa7468e41bd58d6d1914b2adb9da64cf"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet56_Item_TEX.upk",
+    "bytes": 2243519,
+    "sha256": "7b1858f91aae04787b1ad3cf108ade4c8d26b1561ab359376001fb4c51bf5076"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet56_MAT.upk",
+    "bytes": 2599112,
+    "sha256": "9e15aac5a6d424df232c5818015f184334d07ce7e4b93957b880916eb191c72a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet56_TEX.upk",
+    "bytes": 28540102,
+    "sha256": "944656ef34655b53894fbdc6881778a19290a66b89caf3e26bf76889f9285ede"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet57_Item_TEX.upk",
+    "bytes": 2182251,
+    "sha256": "67f40be8ff8fa3e279038f9e0ba443ecb126dba932f3ce2e94f4164489817c1f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet57_MAT.upk",
+    "bytes": 2413355,
+    "sha256": "09212aef6bdaa74fc18d97fa8f3d95d4c5b3e2f3397f09cce8af0cb8eff94c4f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet57_TEX.upk",
+    "bytes": 91141365,
+    "sha256": "8052ba7ee1072dfd321f5de57142b214c69dc6abdb25aadd5b066cbd74942a10"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet58_Item_TEX.upk",
+    "bytes": 2224573,
+    "sha256": "cae6a169c28cb76b6f5b21dedb5ed57160e613d0e5e591f9f9cdd39feee52739"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet58_MAT.upk",
+    "bytes": 2571108,
+    "sha256": "19a0feea8d8d1e2476ab1034b475540dfc8117e2ffa6bd8cc0b5f747505e80cc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet58_TEX.upk",
+    "bytes": 79637456,
+    "sha256": "b9469037e75a66ada9f2174523b65e92e46e5d9f7cd858ff2f5902b0056aa6d9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet59_Item_TEX.upk",
+    "bytes": 10282809,
+    "sha256": "4cc64182f935a368a5c0be893dd8c3989a862581b8e632dc62522bc2af7a3708"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet59_MAT.upk",
+    "bytes": 13848665,
+    "sha256": "5f78d4ab1e5528ed4b10bb7c94b7f91aa40fcecb95a2976f9ba1a55f6831d502"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet59_TEX.upk",
+    "bytes": 506012303,
+    "sha256": "efb7f912d2ffa18b34f99b22ea53f12e2a62ef3475ceb092da511f090a96c978"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet60_Item_TEX.upk",
+    "bytes": 2376695,
+    "sha256": "355966f82396c89e503d73b0e9fecc4eb281dae2f38a58a971440dff02a89113"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet60_MAT.upk",
+    "bytes": 2562575,
+    "sha256": "caaecad431d6450e5496e49a9b653caf4e44e3a78e7568f58f7551bfdc9383dd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet60_TEX.upk",
+    "bytes": 95507722,
+    "sha256": "19ecb1cb6676dc465caa16837e936eab8404568dbd477c9971d5497860d585b7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet61_Item_TEX.upk",
+    "bytes": 2200332,
+    "sha256": "8a8e488ff79eb325e10058195ce5a224dd20d82a3aef8d6104f0fa6e38474cfe"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet61_MAT.upk",
+    "bytes": 2241440,
+    "sha256": "52f36925b62b71294524de172da63b7d258d71442d79d12192d190ebc52d3ab6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet61_TEX.upk",
+    "bytes": 90343969,
+    "sha256": "550b89732a6bb022b290c8dc798265760192fb6df70c5ef14ecd953edebd9547"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet62_Item_TEX.upk",
+    "bytes": 10170915,
+    "sha256": "91dadb567863031bc57054a7242569808dae716a73d43d6461038128f0f1ab89"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet62_MAT.upk",
+    "bytes": 11465325,
+    "sha256": "1de7dc34cf1de1fa9750e1c81a008e01559aa4892680d83bdbce1c8b9e8adf0e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet62_TEX.upk",
+    "bytes": 536086890,
+    "sha256": "4a003297647e31787f614d36df2376021e7c8ce3fde5115f141f54786d4f9b01"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet63_Item_TEX.upk",
+    "bytes": 2181819,
+    "sha256": "bfd036b18524e889cf47e0ab6557a2efbd3a9977201939087f5d547ebd12a4ae"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet63_MAT.upk",
+    "bytes": 2526995,
+    "sha256": "e1b4c7069e181537ba36ecef6311da9abccf331b857457c4f737552d5c79ce0e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet63_TEX.upk",
+    "bytes": 170513842,
+    "sha256": "1bbbdb1703b383626eb943022c679521192358da8037dcbab7eed43c6f8728d2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet64_Item_TEX.upk",
+    "bytes": 1826432,
+    "sha256": "d249ae1a9fcfa987c1cbd1a653a98b5d63c6f40cea34159fb1c68c898c80c739"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet64_MAT.upk",
+    "bytes": 2415175,
+    "sha256": "9c9aef6f8c901b7dad3493d44cf979ff947d2405412b192bcda2215c599a395c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet64_TEX.upk",
+    "bytes": 392090450,
+    "sha256": "cebacad46b1ca5851823634a5656ef65e1325e58691e50089567222e064ca181"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet65_Item_TEX.upk",
+    "bytes": 1636222,
+    "sha256": "222d4e37b2f4489ceb6648b4909a682c1bfd6f4473ab18bc51d7810a9acf1754"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet65_MAT.upk",
+    "bytes": 1846192,
+    "sha256": "052c5aff4dc69691c4103b432c7b37646618819359b0f7a5045d4892336ad37a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet65_TEX.upk",
+    "bytes": 409674071,
+    "sha256": "4e560fca209ce309abcfc7e32dc54a09682bf59fc22ce556cab618106e66a0f9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet66_Item_TEX.upk",
+    "bytes": 2364319,
+    "sha256": "dfbde443e64c7a0b8b9170ba1ee24bb7279f8efe8a7b4839cc8372550fe80d29"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet66_MAT.upk",
+    "bytes": 2785889,
+    "sha256": "18f98d8d198db42defb9ea76328375a890a4331d5980ccc58e325821f3717e97"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet66_TEX.upk",
+    "bytes": 143565543,
+    "sha256": "ff6109e09bb50fc1b6d46cc68831cbccab280504eb6ef2310bc0a98cb84764db"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet67_Item_TEX.upk",
+    "bytes": 2266700,
+    "sha256": "c401faa84b5b3efaaabbd5eaaa2eadc10f07bfd880056566eecbbc5bed697351"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet67_MAT.upk",
+    "bytes": 2608645,
+    "sha256": "f60833f8505fc271b93af6492cd3b7cb24949c6663326ffa71309ff12c598c5b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet67_TEX.upk",
+    "bytes": 97161337,
+    "sha256": "046342f94b8a8759323ed51b9db0387b3443b513238701694b58d140726db830"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet68_Item_TEX.upk",
+    "bytes": 2334932,
+    "sha256": "c8b1bcf229774a964b15be830bae962d46da8d80fdb58ce2bebce24f69860222"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet68_MAT.upk",
+    "bytes": 2287784,
+    "sha256": "c00ce2f6a6076e11996efb53ecc768a6dddc131691e2b3afbe19a7b76e3c4176"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet68_TEX.upk",
+    "bytes": 95287121,
+    "sha256": "3899eabbadff86f8934175c270a304fff9f9facc5096c3c2c058708064e0ac85"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet69_Item_TEX.upk",
+    "bytes": 10320899,
+    "sha256": "5c7340b67ad8913df0266277f5183036dec3abc9749d134cf4ba0fa7a6b310ea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet69_MAT.upk",
+    "bytes": 13127161,
+    "sha256": "add670d06fa7c33f5184452074d8067fc8f3ee2eedb5cb49f9b0b56a1565ffb0"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet69_TEX.upk",
+    "bytes": 410518848,
+    "sha256": "3b4302c6fd72d6d849f6e6eb4e8f7f8978ea060ab9cfd808a7a99da80d4cc3da"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet70_Item_TEX.upk",
+    "bytes": 1898664,
+    "sha256": "c3df60db2ea259ed9b7f39e92d709a12d73cc3b25a1ffd65bcfaffc69ea20bae"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet70_MAT.upk",
+    "bytes": 1926303,
+    "sha256": "43f1655786a5d96806de63ee232dfba15c3b7ad430f19fab411252b0179e69af"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet70_TEX.upk",
+    "bytes": 362762891,
+    "sha256": "3c96b48508bc84cca5122a0d7c4ccb299414faa58e3c96d88aed4abb9f8ed968"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet71_Item_TEX.upk",
+    "bytes": 1865497,
+    "sha256": "092db8471d4dc3bf66dd9840bd22cd21be8beed98355711189e47cc99647d567"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet71_MAT.upk",
+    "bytes": 1787638,
+    "sha256": "7d59cc0817cea6c8ce1206f0428f3f7357120c13fb0e2daf8628a4986efc8ee5"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet71_TEX.upk",
+    "bytes": 253581130,
+    "sha256": "3a4fafd75bf5862b47d3de5ee690a1a3fe2bf3eaaab2b34c1cf0717816874b81"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet72_Item_TEX.upk",
+    "bytes": 2348615,
+    "sha256": "a57f3d72d9eaf9823e6139d3980c583f720a763a9bf8a6b20bb80c974a702500"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet72_MAT.upk",
+    "bytes": 3221853,
+    "sha256": "d3498dbd07fe5eeab0ffe9f8e02d29444bf9633f6624cb7399eb213514169ac4"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet72_TEX.upk",
+    "bytes": 132232835,
+    "sha256": "61baea99b7e08c285997b34ee15b5487f2e3967a21e28f4bfebeabb5aa2307e3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet73_Item_TEX.upk",
+    "bytes": 2244049,
+    "sha256": "68b1ba8f31ee8a48632ca3d4b38cdf3bac6175231af5a1c138be6786d2d2681b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet73_MAT.upk",
+    "bytes": 2926440,
+    "sha256": "0fbf248077b639c9ac9894e5350ef2331d2e3348863020409e3a62d18ac13b1b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet73_TEX.upk",
+    "bytes": 141374618,
+    "sha256": "06d433e1954e0eddd688f349a0f810c84d36c5c4e46b20987458344559d34d23"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet74_Item_TEX.upk",
+    "bytes": 2267017,
+    "sha256": "61c50d5b0785fe979a4361b60aa506cf6e504c8e06abf7378145c91e99dd7359"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet74_MAT.upk",
+    "bytes": 3188736,
+    "sha256": "45ff838364a04cfaa7febb6b2914550ba0b15bb5bac5aa232e06f3936b76efd8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet74_TEX.upk",
+    "bytes": 99003988,
+    "sha256": "33b6b40aab7d673a5eeeeab76ce276521d203d37211319c98246d6e923a907df"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet75_Item_TEX.upk",
+    "bytes": 9855015,
+    "sha256": "01af5377e141d443d28ca3aec9a911deffe247d5623c06096f072f5e7a8fcd8f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet75_MAT.upk",
+    "bytes": 10680225,
+    "sha256": "08867982f4850366382c9a4b111eb19daf10debaf2eb24a1edfa806399858333"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet75_TEX.upk",
+    "bytes": 518716825,
+    "sha256": "5a01b5668469a7e0d20a832bc966d35f14e713f9464a69aa03cbd6d16f5c5cfc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet76_Item_TEX.upk",
+    "bytes": 1753416,
+    "sha256": "1d44f1828435db7d34ae141a1f270a79a319837362d26dab1fa9cc1a17562edc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet76_MAT.upk",
+    "bytes": 1767343,
+    "sha256": "666b7adeba71763588b1e621ca617b55f3224c1b8bf91b27946edf124bdf1708"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet76_TEX.upk",
+    "bytes": 336559364,
+    "sha256": "bd876738aff5fdea865fb31ab6cf398c6ef23ccf6a5f1f5450ba17d3a0d6d53d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet77_Item_TEX.upk",
+    "bytes": 810347,
+    "sha256": "1781123022ad61b980448077a3312476aea058c5bd9f6d0f67c19c0282c88c5d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet77_MAT.upk",
+    "bytes": 617190,
+    "sha256": "105e89842ee01dec82ee2c0d626c947b037b153cee2347788a6c825751e1ac71"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet77_TEX.upk",
+    "bytes": 28514628,
+    "sha256": "05f429369d32f3521f96801d22d73df5e7d71579e9678068a7a64df3c55af996"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet78_Item_TEX.upk",
+    "bytes": 7639393,
+    "sha256": "fb78e83c79ba8ca4a15c6515d73e86b844f88ef86f86178bc42efc70381c3188"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet78_MAT.upk",
+    "bytes": 9967221,
+    "sha256": "da92c7c5cb584f824385732da78e3fcbe10451e16e6e178b305e6cdeade21816"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet78_TEX.upk",
+    "bytes": 612639268,
+    "sha256": "2f81bacf8be8fd216525b16948b310c60c1a79f95db7696951c2eaba06daa4ad"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet79_Item_TEX.upk",
+    "bytes": 1978629,
+    "sha256": "af910a1b1e91d09591e4a7bf18d9e8a0b980c732ff6f15e0d9b35fd4ef1e7492"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet79_MAT.upk",
+    "bytes": 2262412,
+    "sha256": "6e9360192bf73f14c68c0e0be785b54c07199257a9f34cc8805e91a75f6d0adf"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet79_TEX.upk",
+    "bytes": 96493754,
+    "sha256": "493869baba21a91af0543870e26e3752a8af33d0d647ac2dcd51e303581120ea"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet80_Item_TEX.upk",
+    "bytes": 2271845,
+    "sha256": "09d9a2a5d45d3510384d021f5d75f71639cad714a48d77233bc61dd7985cfc40"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet80_MAT.upk",
+    "bytes": 2494799,
+    "sha256": "dc0442f665c33775c86a8f2add636feffc098fc2a36cef060eb8a2d81722b1b8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet80_TEX.upk",
+    "bytes": 100254413,
+    "sha256": "2caea1bfa0dd9ffddc0e3075158a305dcce9065bc37400410aa3a8252c0f5a45"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet81_Item_TEX.upk",
+    "bytes": 571489,
+    "sha256": "9f5281b6872f1adeeed6001d2de890d135b2edbd5f039ce9398a975f3f5e221e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet81_MAT.upk",
+    "bytes": 631931,
+    "sha256": "600c885db91cfe158dd2121b4b6ec519ec69b80036f9c1607d2f9797f22f1937"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet81_TEX.upk",
+    "bytes": 90915761,
+    "sha256": "c94c474c4e74ff1d88971d6c292b781dbaf0251e2b855708de99e00f34852428"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet82_Item_TEX.upk",
+    "bytes": 1788873,
+    "sha256": "c1907b9c367f75f72d0d4dc92dfa7e029db5cba16ea2b82d8c16c4232a0ed9ec"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet82_MAT.upk",
+    "bytes": 1465547,
+    "sha256": "13b1ff5ca789243ebde4b4bc036f3d6746ed4d372a439fb7d723e74aa2c04548"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet82_TEX.upk",
+    "bytes": 332893546,
+    "sha256": "85248df5783e1387259bd523edeb6bfdc7df7cdfd846d135f41d3db9fab1c365"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Christmas_Item_TEX.upk",
+    "bytes": 237909,
+    "sha256": "0ce8da0cc6b62619186cdafa277a2119a9ca110040a5e155435d514fa260b389"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi01_Item_TEX.upk",
+    "bytes": 6179771,
+    "sha256": "e7a421b87de39a6a05b29d21cd11e0a84cc0428a8ca0b3278ce96dbdbca85d3f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi01_MAT.upk",
+    "bytes": 5960630,
+    "sha256": "bf15512dca9d3f3b65d344685e64c1adb376233abbefced713a02dfd498dbaa8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi01_TEX.upk",
+    "bytes": 232246721,
+    "sha256": "e7e0edac2ba538ac407b9a9487d9db76f5cde2a6816ceeeb186e2ee081790a1a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_03_Item_TEX.upk",
+    "bytes": 3211474,
+    "sha256": "bc405458141e5f0e16b270243609b6042eb27a9e228511207a371bec822bd420"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_03_MAT.upk",
+    "bytes": 3444010,
+    "sha256": "6184e6dadd98d6f956cec99f8041f3716f0260e6ec20967933f27663862471be"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_03_TEX.upk",
+    "bytes": 151900920,
+    "sha256": "e45a1cc4120124bbda6e501641afcc4302130345852dadcc191a40e1aa523c58"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_04_Item_TEX.upk",
+    "bytes": 3521418,
+    "sha256": "934519458873888e407e20b525b7960d01c161ad2850604dcb1e41ea3c3e3abc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_04_MAT.upk",
+    "bytes": 3395823,
+    "sha256": "5ea9d888a7504090af4ca8bcb1c7037b8880bd67314cd34737cf5d78b4db38b1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_DragonKoi_04_TEX.upk",
+    "bytes": 145321567,
+    "sha256": "9712c9bcfc07cd2a50b3b641942f857e6d369cf341319fc08db99c08f575f372"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Halloween_Item_TEX.upk",
+    "bytes": 281575,
+    "sha256": "110e70b5741a6cfb4e6bb44f45a6e2df80b45d582e273447aaf0edb70eccd60d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Halloween_MAT.upk",
+    "bytes": 349951,
+    "sha256": "935e7a51561d276a15b9b8a76e86db5c815deb2aa8fe8d4209178db12a433973"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Halloween_TEX.upk",
+    "bytes": 7187326,
+    "sha256": "f8ecd0c352fd9872e8f3b80c498706e424e220277f15244348898902b0e68b1b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Mr_Fosters_Item_TEX.upk",
+    "bytes": 2563270,
+    "sha256": "e53211ffdedd59b393937d0c9c34f6004cc4f24fbca1d7e56836f1a8aa05e22d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Mr_Fosters_MAT.upk",
+    "bytes": 2989702,
+    "sha256": "1f08419330c14c2c1d6046e0eb30653fe2a95eb8da6d8d7d980edcced6b18ccb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Mr_Fosters_TEX.upk",
+    "bytes": 111393523,
+    "sha256": "b32d04a4bcbe9256fe20ac5d73634fb7fa272a8aeed42d8f586ead963a516cfc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige01_Item_TEX.upk",
+    "bytes": 2638074,
+    "sha256": "1f14fcceb0d9bc574d4fa4cfabfa2a0f2ef225dc48d789f58d46ea9369d058e6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige01_MAT.upk",
+    "bytes": 2627559,
+    "sha256": "1c3a6a8c3878da77f0827dfab3809d2075f6742ca9d8e798aaadc0de7fa2cb60"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige01_TEX.upk",
+    "bytes": 47667515,
+    "sha256": "39be3c5160d1f33b5f9d5f8813654415e997d3c914ae87d57823a8d36f2bf34a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige02_Item_TEX.upk",
+    "bytes": 2818626,
+    "sha256": "cc09942f083416deea0b010a5f6476acd55c74398d3482cfb6abef2887e937ff"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige02_MAT.upk",
+    "bytes": 3197036,
+    "sha256": "971837df46519fe508d1f06275f375412e9afd084fd8edd1256ae0a0cff9ad9f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige02_TEX.upk",
+    "bytes": 74273570,
+    "sha256": "7a1dfdd27727733ffb2c0abee2fdb9bce1dc51e012870b3e143a4e8f2ba6e91b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige03_ItemTEX.upk",
+    "bytes": 2769781,
+    "sha256": "16b862b7bc9c2ae1711be4a502616d822a54caff85762c9c353556af6bbde65c"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige03_MAT.upk",
+    "bytes": 2921671,
+    "sha256": "5e2366f1005059abbf1ae15b5581018e72a0f5910a8c4f61fe5e5e855f650588"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige03_TEX.upk",
+    "bytes": 67581724,
+    "sha256": "ce3f7dac82cb28e9bc2c10087675a15725b158b58f699c058477e767f0163996"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige04_ItemTEX.upk",
+    "bytes": 2887351,
+    "sha256": "25e53866b11822b38dfd04e6eabc5a63ddc3caeacc263889f031bdbb173cc6a2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige04_MAT.upk",
+    "bytes": 3208966,
+    "sha256": "fee17c51137a01dd89bc96a55ab0825f6fa24aeac6152f6607e1fd34f1838c2e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige04_TEX.upk",
+    "bytes": 76128219,
+    "sha256": "07bc0794900826dbbe7c9ad88652f615b524770527d3a67038a27ef5309ae3e3"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige05_Item_TEX.upk",
+    "bytes": 2884997,
+    "sha256": "1fe93c986d719999b7d19079340c8f1b74cec173b801824a59f185c299e8a21d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige05_MAT.upk",
+    "bytes": 3507570,
+    "sha256": "5da745a50793d5c699fde0a0e11e29c99ff35b394dd66f367f872c02c22573f9"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Prestige05_TEX.upk",
+    "bytes": 83999564,
+    "sha256": "2ab74b2af37d7a21c15a31fd0cca2efb4f80b8385dc7c4638e4fdfa434362838"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Stars02_Item_TEX.upk",
+    "bytes": 1498887,
+    "sha256": "a2f915ffa94f539ecebdc18b4acae7417fcf8b647b462876f0a4f7e8d91bcad8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_Stars_Item_TEX.upk",
+    "bytes": 1459370,
+    "sha256": "a0d1f3698306e823ffc840284eb86c296e26ea091ac48b6c62ad0e03aa8a37a6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultStars01_MAT.upk",
+    "bytes": 2015563,
+    "sha256": "7d7686f82f195d1f5bcdf3b168b016bb56453173bf7d64091b374f93a8767f7e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultStars01_TEX.upk",
+    "bytes": 71778168,
+    "sha256": "e1d79d8f7efe554ccef59d861519765fcf67dc24955510ef16be1c809c90ea18"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultStars02_MAT.upk",
+    "bytes": 1648384,
+    "sha256": "15b9bd0305f686bbdfb7415deed315f55421329d9e4f96b0863028663b3649fa"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultStars02_TEX.upk",
+    "bytes": 71733408,
+    "sha256": "1a428fd38f3de3306ab2ea3bb59d8b00f3694f877a24d1a3b15d75ec43f8499f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh02_Item_TEX.upk",
+    "bytes": 2542874,
+    "sha256": "bc7eb8c3153f557ab0153d9243f1711f959d1d75a26ae6bed33bd2c7fbe3d871"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh02_MAT.upk",
+    "bytes": 2637315,
+    "sha256": "0ea9b09adf570ec5d3a98d3208d37894910fe22d737d86ca67cfa142fb45c8d7"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh02_TEX.upk",
+    "bytes": 65937975,
+    "sha256": "aa5d5593fa87edad9f2788be8e29cfe7d292dc5147ddb8e25ed635331e588392"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh03_Item_TEX.upk",
+    "bytes": 2601239,
+    "sha256": "dd1aa2a15e94a1c918c24420d5572e63e26a09571e7a0f84b00c88328c4467ad"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh03_MAT.upk",
+    "bytes": 2409641,
+    "sha256": "145733f1c3bf38224789e9d8e60750c605917096fd83bf5fc24b6d547dba3ade"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh03_TEX.upk",
+    "bytes": 95388683,
+    "sha256": "c478f8b3b72e8a25d21a746d1f10e5b99ce90e53ee87ad8366867c961762772e"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh04_Item_TEX.upk",
+    "bytes": 2886376,
+    "sha256": "df531fddc1296ea05bd5a5a6b203af4eb026a4112230442c6802fc25f41d18b8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh04_MAT.upk",
+    "bytes": 2719262,
+    "sha256": "9fe0c2193646d99eb6225e948651ae888d80987301bc2c5f1c5dbeb503d1924a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh04_TEX.upk",
+    "bytes": 107977565,
+    "sha256": "a62f5bc4b3f8dedf50e86dcdfb7ebf0ab401d77361ead9792c4fa8912c200cfb"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh05_Item_TEX.upk",
+    "bytes": 2597719,
+    "sha256": "ee0097f4e704b02a48fd5f97b5adf2e9ca1a0ca0463b1cce732e8ffb9413fec8"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh05_MAT.upk",
+    "bytes": 2579398,
+    "sha256": "331d6172ad946b3dc77e12579228b02ec9d73e0616080c2bd0a34f2282260d8f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh05_TEX.upk",
+    "bytes": 84406871,
+    "sha256": "f16b72870112754973a31ad3be6eef1bdc924d2820944f63b92a6546d9e7cf94"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh06_Item_TEX.upk",
+    "bytes": 2874625,
+    "sha256": "3a0a58956bb8c666e566885a4a4e0e562c08c9889858a93ab0f97c0577510627"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh06_MAT.upk",
+    "bytes": 3035782,
+    "sha256": "2865f6713e0aea939f330e58624549a04e49b5528367d69182e681ad27607a1b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh06_TEX.upk",
+    "bytes": 77257602,
+    "sha256": "5dcdd7e1ec2a88786ccd8b8cdf7be3d0fd6e22685c27081e3279c43ec09af6bc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh07_Item_TEX.upk",
+    "bytes": 1436829,
+    "sha256": "05275dece74ba6a247bc60c20e1141a1f7d9a4abce4bd669260a10dc41a3da09"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh07_MAT.upk",
+    "bytes": 1399149,
+    "sha256": "cfcd6a5810ce220609c211aa90e07704aaf96f4225f90098a97bf14b80e94973"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh07_TEX.upk",
+    "bytes": 40771923,
+    "sha256": "27e12ff8aa6ee55f2bc08c750d75a99e2e345224a7c27781079974c4781992ca"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh08_Item_TEX.upk",
+    "bytes": 1698158,
+    "sha256": "99184dbfb6d7d7795d7b76fca566583df8a7e2bd7ce80eb7734134b0a9c6be40"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh08_MAT.upk",
+    "bytes": 1909190,
+    "sha256": "0fe13b80b29668c1152dacf59d5fdab3ff35451462b657dea0c05b941f77a137"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh08_TEX.upk",
+    "bytes": 79182920,
+    "sha256": "101943f0bc0e77cdfac709105e77eb4bb727fa7979c0fb517127549a4cd0504f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh09_Item_TEX.upk",
+    "bytes": 1166282,
+    "sha256": "45ec5bab7b8982848514bdf954470de047f56962cbb8c7f0b94ac58194ae5cbc"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh09_MAT.upk",
+    "bytes": 1221300,
+    "sha256": "1e0140fa3a656955be2a7f6c1d183d2815af85263457fc1cbe1ff5add9861a9a"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh09_TEX.upk",
+    "bytes": 35122898,
+    "sha256": "d0516345d6335292b1efd6ed8b2864752143292b0dc33107e61e7b43fda0651f"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh10_Item_TEX.upk",
+    "bytes": 1417979,
+    "sha256": "82a7f367b5c45fbdd6b1cafb87f19d345cc4e390436f90acb970028544058aa2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh10_MAT.upk",
+    "bytes": 1603538,
+    "sha256": "3b2982bb877b5e180939502d09280a333582107e1f29663e72f67d137ac8a30b"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh10_TEX.upk",
+    "bytes": 39678259,
+    "sha256": "ea182c6d27c98dbcddc2968317bdde0ab57435db9214d7b8ef75f0ade7b78f04"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh_Item_TEX.upk",
+    "bytes": 10511701,
+    "sha256": "c2382ce77325b6498b2d1bf061dd556503b7ec78e204199907f5935170fba76d"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh_MAT.upk",
+    "bytes": 10434276,
+    "sha256": "e54d7506369fea1e06532571376685e1cbb7a6752afd3aafc96b829e2dd7aa99"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSet_VaultVosh_TEX.upk",
+    "bytes": 85812483,
+    "sha256": "db566d4128540482d131a69da70cb054868af26875171d507a5dd05060e290da"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetEA01_Item_TEX.upk",
+    "bytes": 1149885,
+    "sha256": "0f10bc5ee079bdb811f2715b19fef27abee133ee297e94b46cb1b3d2b233a2ab"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetEA01_MAT.upk",
+    "bytes": 1016351,
+    "sha256": "85a76256ce5d724892bcc3b645fec0ce473bc636751d8b0b1efeff13c60de927"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetEA01_TEX.upk",
+    "bytes": 17903575,
+    "sha256": "452fd6786444768a002f0674d1d0f24e6f7d2e505278a6add5daa7eb048e79db"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN01_Item_TEX.upk",
+    "bytes": 6475519,
+    "sha256": "659dda91320dc8f9ec52b38eda26c5b57fa0c7c36968407e54c2bf018a9c5902"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN01_MAT.upk",
+    "bytes": 4713140,
+    "sha256": "afa4bf37d0844871f35ca558464ed0b6ed9ba32590831823d65d64f29294c7ce"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN01_TEX.upk",
+    "bytes": 44783634,
+    "sha256": "2fa3d61d414ff74e05e3f6f1f6ebb41c9659f8dcd9f71380969291fee40a09bd"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN02_Item_TEX.upk",
+    "bytes": 7223826,
+    "sha256": "f761c659a5b968ad15e06d9d467325d042a48d7cbed4ebb4547bd3d7879e5ac6"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN02_MAT.upk",
+    "bytes": 5468919,
+    "sha256": "d33e71c2509ab56f970b418e7e243d1231f07617afc9f47ee84e7687faf91a91"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN02_TEX.upk",
+    "bytes": 54888052,
+    "sha256": "856f9d5f751c4e5a04e76df09c144beddceb41982f335fe89196346cf08f2c75"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN03_Item_TEX.upk",
+    "bytes": 6997349,
+    "sha256": "8292ba232d011762c92212cace0b7d2896ecff86f4f7ef21e0d75072554b08c2"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN03_MAT.upk",
+    "bytes": 5167520,
+    "sha256": "fe5b5f2fa8c3d5e7671ec1c6eed601666a55fa1061f91850abfa180d086a16f1"
+  },
+  {
+    "path": "KFGame/BrewedPC/Packages/Weapons/Skins/WEP_SkinSetPSN03_TEX.upk",
+    "bytes": 17722423,
+    "sha256": "6ec8839ee7a1725349c13357d2dd9099810986e1b896c1bac0fd7a8d81617f8f"
+  }
+]

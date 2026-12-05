@@ -1,0 +1,19 @@
+[package]
+name = "kf2cleaner"
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+lz4_flex = "0.13"
+crc32fast = "1"
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Diagnostics_ToolHelp", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Ioctl"] }
+
+[profile.release]
+strip = "symbols"
+
