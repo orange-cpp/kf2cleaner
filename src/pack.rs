@@ -52,6 +52,7 @@ pub fn write(
     input: &mut impl Read,
     output: &mut (impl Write + Seek),
     length: u64,
+    mut compress: impl FnMut(&[u8]) -> io::Result<Vec<u8>>,
 ) -> io::Result<u64> {
     let count = count_blocks(length)?;
     output.seek(SeekFrom::Start(HEADER_SIZE + count * RECORD_SIZE))?;
@@ -60,7 +61,7 @@ pub fn write(
     for block in 0..count as usize {
         let data = &mut plain[..plain_size(length, block)];
         input.read_exact(data)?;
-        let compressed = lz4_flex::block::compress(data);
+        let compressed = compress(data)?;
         let stored = if compressed.len() < data.len() {
             &compressed[..]
         } else {
@@ -205,8 +206,10 @@ mod tests {
         source[n * 2..].fill(42);
         let mut compressed = Cursor::new(Vec::new());
         assert!(
-            write(&mut &source[..], &mut compressed, source.len() as u64).unwrap()
-                < source.len() as u64
+            write(&mut &source[..], &mut compressed, source.len() as u64, |block| {
+                Ok(lz4_flex::block::compress(block))
+            })
+            .unwrap() < source.len() as u64
         );
         compressed.get_mut().resize(source.len(), 0);
         let mut reader = Packed::open(Cursor::new(compressed.get_ref())).unwrap();

@@ -20,6 +20,8 @@ use windows_sys::Win32::{
 use crate::{compression, pe};
 
 const STOCK_SHA: &str = "77ab9c2cf43aeaa3038274fff3822064815a3ea02a1b3c81870cdc12a885c994";
+// The v1.0.0 runtime already decodes the LZ4 blocks written by the HC encoder.
+const V1_LZ4_RUNTIME_SHA: &str = "d3abf526dbf98f4f66b396a3d2176ea5fad5ca112ddc6d2f7e382ee99a8f7215";
 const PREVIOUS_RUNTIME_HASHES: [&str; 2] = [
     "fc623f98552d9eda9b9a38b7f8a1c76edb29caa7671f3a2abf761e373fd88414",
     "84dee875f8736c381b0d1fee84ccf859d58465a9dad0ef2d94286a4df7b5c89b",
@@ -164,7 +166,11 @@ impl Install {
     }
 
     fn patched(&self, current: &[u8]) -> io::Result<bool> {
-        Ok(self.matches_patch(current)? && read_regular(&self.runtime)? == RUNTIME)
+        if !self.matches_patch(current)? {
+            return Ok(false);
+        }
+        let runtime = read_regular(&self.runtime)?;
+        Ok(runtime == RUNTIME || sha_bytes(&runtime) == V1_LZ4_RUNTIME_SHA)
     }
 
     fn matches_patch(&self, current: &[u8]) -> io::Result<bool> {
@@ -240,19 +246,21 @@ fn ignored_assets(list: &[Asset]) -> HashSet<String> {
 
 pub fn convert_assets(
     root: &Path,
-    decompress: bool,
+    operation: compression::Operation,
     progress: impl Fn(usize, usize),
 ) -> io::Result<compression::Converted> {
     let install = Install::open(root)?;
     let _lock = install.lock()?;
-    if !decompress && !install.patched(&read_regular(&install.exe)?)? {
+    if operation != compression::Operation::Decompress
+        && !install.patched(&read_regular(&install.exe)?)?
+    {
         return Err(error(
             "Apply the current KF2 Cleaner patch before compressing assets.",
         ));
     }
     compression::convert(
         &install.root,
-        decompress,
+        operation,
         &ignored_assets(&assets()?),
         progress,
     )

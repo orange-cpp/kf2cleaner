@@ -15,6 +15,13 @@ use windows_sys::Win32::{
 
 use crate::pack::{self, Packed};
 
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Operation {
+    Compress,
+    Recompress,
+    Decompress,
+}
+
 #[derive(Default, Debug)]
 pub struct Stats {
     pub packed: usize,
@@ -146,7 +153,7 @@ fn sparse(file: &File) -> io::Result<()> {
 
 pub fn convert(
     root: &Path,
-    decompress: bool,
+    operation: Operation,
     ignored: &HashSet<String>,
     progress: impl Fn(usize, usize),
 ) -> io::Result<Converted> {
@@ -154,12 +161,11 @@ pub fn convert(
     let total = files.len();
     let mut result = Converted::default();
     for (index, path) in files.into_iter().enumerate() {
-        let outcome = if decompress {
-            unpack_file(&path)
-        } else if optional_skin(root, &path, ignored) {
-            Ok(None)
-        } else {
-            pack_file(&path)
+        let outcome = match operation {
+            Operation::Compress if optional_skin(root, &path, ignored) => Ok(None),
+            Operation::Compress => pack_file(&path, false),
+            Operation::Recompress => pack_file(&path, true),
+            Operation::Decompress => unpack_file(&path),
         };
         match outcome {
             Ok(Some(bytes)) => {
@@ -174,23 +180,38 @@ pub fn convert(
     Ok(result)
 }
 
-fn pack_file(path: &Path) -> io::Result<Option<u64>> {
+fn pack_file(path: &Path, recompress: bool) -> io::Result<Option<u64>> {
     let mut original = File::open(path)?;
     let logical = original.metadata()?.len();
-    if logical < 256 * 1024 || pack::has_header(&mut original)? {
+    if logical < 256 * 1024 || pack::has_header(&mut original)? != recompress {
         return Ok(None);
     }
-    let mut tag = [0; 4];
-    original.seek(SeekFrom::Start(0))?;
-    original.read_exact(&mut tag)?;
-    if tag != [0xc1, 0x83, 0x2a, 0x9e] {
-        return Ok(None);
+    if !recompress {
+        let mut tag = [0; 4];
+        original.seek(SeekFrom::Start(0))?;
+        original.read_exact(&mut tag)?;
+        if tag != [0xc1, 0x83, 0x2a, 0x9e] {
+            return Ok(None);
+        }
+        original.seek(SeekFrom::Start(0))?;
     }
-    original.seek(SeekFrom::Start(0))?;
     let before = size_on_disk(path)?;
     let mut temporary = tempfile::NamedTempFile::new_in(path.parent().unwrap())?;
-    let encoded = pack::write(&mut original, &mut temporary, logical)?;
-    if encoded + 65_536 >= before || encoded >= logical {
+    let encoded = if recompress {
+        let mut decoded = Packed::open(&mut original)?;
+        pack::write(&mut decoded, &mut temporary, logical, |block| {
+            lz4::block::compress(
+                block,
+                Some(lz4::block::CompressionMode::HIGHCOMPRESSION(9)),
+                false,
+            )
+        })?
+    } else {
+        pack::write(&mut original, &mut temporary, logical, |block| {
+            Ok(lz4_flex::block::compress(block))
+        })?
+    };
+    if encoded >= logical || encoded >= before || (!recompress && before - encoded <= 65_536) {
         return Ok(None);
     }
     sparse(temporary.as_file())?;
@@ -259,9 +280,36 @@ mod tests {
         let fixture = directory.path().join("test.upk");
         let data = [vec![0xc1, 0x83, 0x2a, 0x9e], vec![7; 2 * 1024 * 1024]].concat();
         fs::write(&fixture, &data).unwrap();
-        assert!(pack_file(&fixture).unwrap().unwrap() > 0);
-        assert!(pack_file(&fixture).unwrap().is_none());
+        assert!(pack_file(&fixture, false).unwrap().unwrap() > 0);
+        assert!(pack_file(&fixture, false).unwrap().is_none());
         assert_eq!(fs::metadata(&fixture).unwrap().len(), data.len() as u64);
+        assert!(unpack_file(&fixture).unwrap().is_some());
+        assert_eq!(fs::read(&fixture).unwrap(), data);
+    }
+
+    #[test]
+    fn recompression_keeps_only_smaller_verified_packages() {
+        let directory = tempfile::tempdir().unwrap();
+        let fixture = directory.path().join("test.upk");
+        let data = [vec![0xc1, 0x83, 0x2a, 0x9e], vec![7; 2 * 1024 * 1024]].concat();
+        fs::write(&fixture, &data).unwrap();
+        assert!(pack_file(&fixture, true).unwrap().is_none());
+        let mut file = File::create(&fixture).unwrap();
+        let mut first_block = true;
+        pack::write(&mut &data[..], &mut file, data.len() as u64, |block| {
+            Ok(if std::mem::take(&mut first_block) {
+                lz4_flex::block::compress(block)
+            } else {
+                block.to_vec()
+            })
+        })
+        .unwrap();
+        sparse(&file).unwrap();
+        file.set_len(data.len() as u64).unwrap();
+        drop(file);
+
+        assert!(pack_file(&fixture, true).unwrap().unwrap() > 0);
+        assert!(pack_file(&fixture, true).unwrap().is_none());
         assert!(unpack_file(&fixture).unwrap().is_some());
         assert_eq!(fs::read(&fixture).unwrap(), data);
     }
@@ -274,7 +322,7 @@ mod tests {
         let mut saved = 0;
         for relative in RUNTIME_ASSETS {
             let path = root.join(relative);
-            saved += pack_file(&path).unwrap().unwrap();
+            saved += pack_file(&path, false).unwrap().unwrap();
             assert!(is_packed(&path).unwrap());
         }
         assert!(crate::cleaner::restore(&root).is_err());
@@ -285,7 +333,8 @@ mod tests {
     #[ignore = "requires a compressed KF2 audit copy"]
     fn restore_runtime_test() {
         let root = runtime_fixture();
-        let restored = crate::cleaner::convert_assets(&root, true, |_, _| {}).unwrap();
+        let restored =
+            crate::cleaner::convert_assets(&root, Operation::Decompress, |_, _| {}).unwrap();
         assert!(restored.errors.is_empty(), "{:?}", restored.errors);
         assert_eq!(restored.files, RUNTIME_ASSETS.len());
         crate::cleaner::restore(&root).unwrap();

@@ -9,12 +9,15 @@ use std::{
 };
 
 use eframe::egui;
+
 mod cleaner;
 mod compression;
 mod image;
 mod pack;
 mod pe;
 mod signatures;
+
+use compression::Operation;
 
 const DEFAULT_GAME: &str = r"C:\Program Files (x86)\Steam\steamapps\common\killingfloor2";
 
@@ -24,8 +27,7 @@ enum Action {
     Patch,
     Clean,
     Restore,
-    Compress,
-    Decompress,
+    Convert(Operation),
 }
 
 enum Message {
@@ -70,8 +72,9 @@ impl App {
             Action::Patch => "Backing up and patching KFGame.exe…",
             Action::Clean => "Verifying and removing packages…",
             Action::Restore => "Restoring the original executable…",
-            Action::Compress => "Compressing and verifying LZ4 packages…",
-            Action::Decompress => "Decompressing and verifying packages…",
+            Action::Convert(Operation::Compress) => "Compressing and verifying LZ4 packages…",
+            Action::Convert(Operation::Recompress) => "Recompressing packages with LZ4 HC level 9…",
+            Action::Convert(Operation::Decompress) => "Decompressing and verifying packages…",
         }
         .into();
         thread::spawn(move || {
@@ -106,20 +109,22 @@ impl App {
                         }
                         summary
                     }
-                    Action::Compress | Action::Decompress => {
-                        let decompress = matches!(action, Action::Decompress);
-                        let result =
-                            cleaner::convert_assets(&folder, decompress, |done, total| {
-                                let _ = sender.send(Message::Progress(done, total));
-                            })?;
-                        let mut summary = if decompress {
-                            format!("Decompressed {} packages.", result.files)
-                        } else {
-                            format!(
+                    Action::Convert(operation) => {
+                        let result = cleaner::convert_assets(&folder, operation, |done, total| {
+                            let _ = sender.send(Message::Progress(done, total));
+                        })?;
+                        let mut summary = match operation {
+                            Operation::Decompress => format!("Decompressed {} packages.", result.files),
+                            Operation::Compress => format!(
                                 "Compressed {} packages and reclaimed {:.2} GiB.",
                                 result.files,
                                 gib(result.bytes)
-                            )
+                            ),
+                            Operation::Recompress => format!(
+                                "Recompressed {} packages and reclaimed {:.2} MiB.",
+                                result.files,
+                                result.bytes as f64 / (1_u64 << 20) as f64
+                            ),
                         };
                         if !result.errors.is_empty() {
                             summary += &format!(
@@ -220,10 +225,15 @@ impl eframe::App for App {
                     ui.label(format!("{} LZ4 packages · {:.2} GiB below original sizes", state.compression.packed, gib(state.compression.saved)));
                     ui.horizontal_wrapped(|ui| {
                         if ui.add_enabled(!working && state.patched && state.compression.eligible != 0, egui::Button::new("Compress remaining packages")).clicked() {
-                            action = Some(Action::Compress);
+                            action = Some(Action::Convert(Operation::Compress));
+                        }
+                        if ui.add_enabled(!working && state.patched && state.compression.packed != 0, egui::Button::new("Recompress with LZ4 HC level 9"))
+                            .on_hover_text("Rechecks already-compressed packages and replaces them if they take up less space. This can take longer than the first pass.")
+                            .clicked() {
+                            action = Some(Action::Convert(Operation::Recompress));
                         }
                         if ui.add_enabled(!working && state.compression.packed != 0, egui::Button::new("Decompress packages")).clicked() {
-                            action = Some(Action::Decompress);
+                            action = Some(Action::Convert(Operation::Decompress));
                         }
                     });
                     if state.compression.packed != 0 {
