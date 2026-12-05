@@ -17,7 +17,11 @@ The removal list passed the main menu and solo startup on Burning Paris, Santa's
 
 Close KF2 and apply the current patch or **Update runtime**. Click **Compress remaining packages** to convert eligible `.upk` and `.kfm` files in `KFGame\BrewedPC\Packages` and `Maps`. The cleaner keeps the original filenames and verifies the full decoded contents before replacing each file. The runtime reads independent LZ4 blocks on demand. Files in the tested removal list stay available for the regular cleanup button.
 
+The fast compression pass saves checked files in `.kf2cleaner-lz4.jsonl` in the installation folder. **Compress remaining packages** is disabled once every eligible file has been checked. Scan again after Steam adds or updates packages.
+
 Use **Recompress with LZ4 HC level 9** to try higher compression on packages that the cleaner has already compressed. This pass takes longer and replaces a package only if the verified replacement takes up less disk space. The same runtime reads both versions.
+
+If you close the cleaner during recompression, run the same action again to continue. KF2Cleaner saves completed checks in `.kf2cleaner-hc9.jsonl` in the installation folder and skips those packages while they remain unchanged.
 
 Use **Decompress packages** to restore the original asset bytes. Allow enough free space for the files to expand. Decompress before using **Restore executable**. Steam Verify can also restore stock assets and the executable.
 

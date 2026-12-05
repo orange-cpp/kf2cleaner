@@ -247,7 +247,7 @@ fn ignored_assets(list: &[Asset]) -> HashSet<String> {
 pub fn convert_assets(
     root: &Path,
     operation: compression::Operation,
-    progress: impl Fn(usize, usize),
+    progress: impl Fn(usize, usize) + Sync,
 ) -> io::Result<compression::Converted> {
     let install = Install::open(root)?;
     let _lock = install.lock()?;

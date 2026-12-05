@@ -126,6 +126,12 @@ impl App {
                                 result.bytes as f64 / (1_u64 << 20) as f64
                             ),
                         };
+                        if result.already_checked != 0 {
+                            summary += &format!(
+                                " Skipped {} packages checked in an earlier pass.",
+                                result.already_checked
+                            );
+                        }
                         if !result.errors.is_empty() {
                             summary += &format!(
                                 " {} files failed verification or conversion.",
