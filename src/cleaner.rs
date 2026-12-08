@@ -32,6 +32,11 @@ const PREVIOUS_RUNTIME_HASHES: [&str; 2] = [
 const BACKUP: &str = "KFGame.exe.kf2cleaner-original";
 const RUNTIME: &[u8] = include_bytes!("../runtime/target/release/kf2_cleaner_runtime.dll");
 const ASSETS: &str = include_str!("../data/tested-assets.json");
+const TESTED_ASSET_COUNT: usize = 456;
+const TESTED_ASSET_BYTES: u64 = 27_554_841_733;
+// Some multiplayer maps require this stock package during the connection.
+const DOSH_VAULT_MATERIAL: &str =
+    "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault03_MAT.upk";
 
 #[derive(Deserialize)]
 struct Asset {
@@ -67,7 +72,12 @@ fn error(message: impl Into<String>) -> io::Error {
 
 fn assets() -> io::Result<Vec<Asset>> {
     let list: Vec<Asset> = serde_json::from_str(ASSETS).map_err(io::Error::other)?;
-    if list.len() != 457 || list.iter().map(|asset| asset.bytes).sum::<u64>() != 27_556_117_363 {
+    if list.len() != TESTED_ASSET_COUNT
+        || list.iter().map(|asset| asset.bytes).sum::<u64>() != TESTED_ASSET_BYTES
+        || list
+            .iter()
+            .any(|asset| asset.path.eq_ignore_ascii_case(DOSH_VAULT_MATERIAL))
+    {
         return Err(error("The embedded asset manifest failed validation."));
     }
     Ok(list)
@@ -244,6 +254,7 @@ pub fn scan(root: &Path) -> io::Result<Scan> {
 fn ignored_assets(list: &[Asset]) -> HashSet<String> {
     list.iter()
         .map(|asset| asset.path.to_ascii_lowercase())
+        .chain(std::iter::once(DOSH_VAULT_MATERIAL.to_ascii_lowercase()))
         .collect()
 }
 
@@ -404,6 +415,17 @@ mod tests {
     use super::*;
 
     #[test]
+    fn keeps_dosh_vault_material_for_multiplayer() {
+        let list = assets().unwrap();
+        assert!(
+            !list
+                .iter()
+                .any(|asset| asset.path.eq_ignore_ascii_case(DOSH_VAULT_MATERIAL))
+        );
+        assert!(ignored_assets(&list).contains(&DOSH_VAULT_MATERIAL.to_ascii_lowercase()));
+    }
+
+    #[test]
     #[ignore = "requires the disposable KF2 audit copy with the previous patch"]
     fn verify_disposable_upgrade() {
         let root = PathBuf::from(std::env::var_os("KF2CLEANER_TEST_COPY").unwrap());
@@ -432,14 +454,14 @@ mod tests {
             "kf2-removal-audit"
         );
         let before = scan(&root).unwrap();
-        assert_eq!(before.files, 457);
+        assert_eq!(before.files, TESTED_ASSET_COUNT);
         patch(&root).unwrap();
         patch(&root).unwrap();
         assert!(scan(&root).unwrap().backup);
         let removed = clean(&root, |_, _| {}).unwrap();
-        assert_eq!(removed.files, 457, "{:?}", removed.failures);
-        assert_eq!(removed.bytes, 27_556_117_363);
-        assert_eq!(clean(&root, |_, _| {}).unwrap().skipped, 457);
+        assert_eq!(removed.files, TESTED_ASSET_COUNT, "{:?}", removed.failures);
+        assert_eq!(removed.bytes, TESTED_ASSET_BYTES);
+        assert_eq!(clean(&root, |_, _| {}).unwrap().skipped, TESTED_ASSET_COUNT);
         let install = Install::open(&root).unwrap();
         restore(&root).unwrap();
         assert_eq!(sha_file(&install.exe).unwrap(), STOCK_SHA);

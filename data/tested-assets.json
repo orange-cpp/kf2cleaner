@@ -665,11 +665,6 @@
     "sha256": "f810ac352fb4956de2160ee713ec768a8569ef22e1cad4f48c945d49fa5ce6a9"
   },
   {
-    "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault03_MAT.upk",
-    "bytes": 1275630,
-    "sha256": "2e0ad0246b3490e2b87d12a59291f8f24b177e071002acf6668e6be253e5e8ad"
-  },
-  {
     "path": "KFGame/BrewedPC/Packages/Characters/Cosmetics/CHR_DoshVault03_MESH.upk",
     "bytes": 141,
     "sha256": "ac1957e53fa5a21e7c102e7e78982e5b1850b92fb7a7aac7d5dc8651a8c1be13"

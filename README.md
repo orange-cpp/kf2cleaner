@@ -8,10 +8,12 @@ The cleaner and its runtime locate the patch sites and UE3 code with unique sign
 
 1. Close KF2 and run `KF2Cleaner.exe`. Select the KF2 install folder and scan it.
 2. Click **Back up and patch**. The cleaner verifies the original executable, saves `Binaries\Win64\KFGame.exe.kf2cleaner-original`, and installs the patch and its cosmetic filter runtime. The patch also skips the Tripwire catalog override download, matching the tested configuration.
-3. Click **Delete tested packages…** to review and confirm permanent deletion. The cleaner checks the SHA-256 of each candidate against the tested install before removing it. The list includes up to 457 packages and 25.66 GiB. If Windows denies write access, run the cleaner as administrator.
+3. Click **Delete tested packages…** to review and confirm permanent deletion. The cleaner checks the SHA-256 of each candidate against the tested install before removing it. The list includes up to 456 packages and 25.66 GiB. If Windows denies write access, run the cleaner as administrator.
 4. **Restore executable** reinstalls the byte-verified backup. Use Steam **Verify integrity of game files** to download any deleted assets. Steam verification can also restore the stock executable.
 
 The removal list passed the main menu and solo startup on Burning Paris, Santa's Workshop, and Biolapse. Other maps, online matches, store and inventory previews remain untested. The runtime shipped by the cleaner provides the tested cosmetic filters without the overlay.
+
+Some online maps require the stock `CHR_DoshVault03_MAT.upk` for joining. If an earlier build removed it, restore that original package in `KFGame\BrewedPC\Packages\Characters\Cosmetics`.
 
 ## LZ4 package compression
 
