@@ -13,6 +13,8 @@ The cleaner and its runtime locate the patch sites and UE3 code with unique sign
 
 The removal list passed the main menu and solo startup on Burning Paris, Santa's Workshop, and Biolapse. Other maps, online matches, store and inventory previews remain untested. The runtime shipped by the cleaner provides the tested cosmetic filters without the overlay.
 
+The runtime hides the promotional carousel, the Vault, Inventory, and Store tabs, the Item Server Connection badge, and the objectives panel on the main menu. When connected to a remote server, it keeps stock HUD and menu classes, filters custom HUD drawing callbacks, and blocks custom Scaleform movies. Workshop maps and package downloads still use the game's normal connection flow.
+
 Some online maps require the stock `CHR_DoshVault03_MAT.upk` for joining. If an earlier build removed it, restore that original package in `KFGame\BrewedPC\Packages\Characters\Cosmetics`.
 
 ## LZ4 package compression

@@ -25,6 +25,7 @@ mod file_io;
 #[allow(dead_code)]
 #[path = "../../src/pack.rs"]
 mod pack;
+mod ui;
 use appearance::{NameTable, NativeOpcode, Opcode};
 
 #[allow(dead_code)]
@@ -167,6 +168,8 @@ unsafe fn install() -> io::Result<()> {
         let _ = array_slot.compare_exchange(array_hook, array, Ordering::AcqRel, Ordering::Acquire);
         return Err(io::Error::other("struct opcode changed"));
     }
+    // A UI binding failure must not disable the existing cosmetic and file hooks.
+    unsafe { ui::install(image, &pe, text, code.rva, sites.names, native) }?;
     Ok(())
 }
 

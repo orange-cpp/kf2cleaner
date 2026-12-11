@@ -45,14 +45,14 @@ pub fn runtime_sites(text: &[u8], text_rva: usize) -> io::Result<RuntimeSites> {
     })
 }
 
-fn relative_target(text: &[u8], rva: usize, displacement: usize) -> io::Result<usize> {
+pub(crate) fn relative_target(text: &[u8], rva: usize, displacement: usize) -> io::Result<usize> {
     let offset = i32::from_le_bytes(text[displacement..displacement + 4].try_into().unwrap());
     (rva + displacement + 4)
         .checked_add_signed(offset as isize)
         .ok_or_else(|| io::Error::other("Invalid relative signature target."))
 }
 
-fn unique(text: &[u8], specification: &str, name: &str) -> io::Result<usize> {
+pub(crate) fn unique(text: &[u8], specification: &str, name: &str) -> io::Result<usize> {
     let pattern: Vec<_> = specification
         .split_ascii_whitespace()
         .map(|part| (part != "??").then(|| u8::from_str_radix(part, 16).expect("signature byte")))

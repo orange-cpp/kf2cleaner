@@ -10,6 +10,7 @@ crate-type = ["cdylib"]
 [dependencies]
 lz4_flex = "0.13"
 crc32fast = "1"
+minhook = "0.9"
 windows-sys = { version = "0.61", features = [
     "Win32_Security",
     "Win32_System_LibraryLoader",

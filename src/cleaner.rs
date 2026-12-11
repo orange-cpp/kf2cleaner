@@ -20,14 +20,17 @@ use windows_sys::Win32::{
 use crate::{compression, pe};
 
 const STOCK_SHA: &str = "77ab9c2cf43aeaa3038274fff3822064815a3ea02a1b3c81870cdc12a885c994";
-// The published v1.0.0 runtime and its local HC build both decode the current LZ4 format.
-const COMPATIBLE_RUNTIME_HASHES: [&str; 2] = [
+const PREVIOUS_RUNTIME_HASHES: [&str; 10] = [
     "d3abf526dbf98f4f66b396a3d2176ea5fad5ca112ddc6d2f7e382ee99a8f7215",
     "8d0b42982c2283bc229f98b581e4178b3c11099e96c822b1e108a65c4cfdca29",
-];
-const PREVIOUS_RUNTIME_HASHES: [&str; 2] = [
     "fc623f98552d9eda9b9a38b7f8a1c76edb29caa7671f3a2abf761e373fd88414",
     "84dee875f8736c381b0d1fee84ccf859d58465a9dad0ef2d94286a4df7b5c89b",
+    "1227a78beb12dcc319cdc246a8ba3fc725cef996b4d17949bd50ca69220eb996",
+    "dc5ef75a7093cb493b40e6c9781e53774e223f34446ba9f2878d8631cf476a45",
+    "7ddcf417ca6dc9dcf7b91d1372d47ff7052cdf144a4cb875112dce06b48aea77",
+    "505d57c5c534781e7c1a19c2af7909b2778dff76693998a417eb386457477ad6",
+    "d19791469a08c03d01d2157d8581d7d683780827d56068248fd7d27666ec93fa",
+    "a2fa57e1cabe4a001927c7cd1b1f7e013ffb0573a0b9b6ac217980b978664a26",
 ];
 const BACKUP: &str = "KFGame.exe.kf2cleaner-original";
 const RUNTIME: &[u8] = include_bytes!("../runtime/target/release/kf2_cleaner_runtime.dll");
@@ -183,7 +186,7 @@ impl Install {
             return Ok(false);
         }
         let runtime = read_regular(&self.runtime)?;
-        Ok(runtime == RUNTIME || COMPATIBLE_RUNTIME_HASHES.contains(&sha_bytes(&runtime).as_str()))
+        Ok(runtime == RUNTIME)
     }
 
     fn matches_patch(&self, current: &[u8]) -> io::Result<bool> {
